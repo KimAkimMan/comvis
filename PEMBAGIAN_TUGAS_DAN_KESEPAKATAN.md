@@ -91,7 +91,7 @@ Menyiapkan data dan pipeline pengolahan yang dapat langsung digunakan untuk mode
 - Validation dan test memakai pengolahan input yang deterministik, tanpa augmentasi acak.
 - Jika ada statistik atau transformasi yang perlu dipelajari dari data, proses penyesuaiannya hanya memakai train.
 
-Hakim dan Deco menyepakati arsitektur awal, ukuran input, urutan kanal, serta normalisasi sebelum pipeline difinalisasi. Misalnya, ukuran `224 × 224` dapat digunakan bila sesuai model yang dipilih; angka ini belum menjadi keputusan arsitektur.
+Model yang disepakati adalah **MobileNetV2 dari nol**, dengan input **RGB 224 × 224**. Hakim dan Deco memastikan normalisasi dan format input konsisten sebelum pipeline difinalisasi.
 
 ### Batas tanggung jawab
 
@@ -121,7 +121,7 @@ Membangun, melatih, memilih, mengevaluasi, dan menyimpan model klasifikasi tiga 
 | Langkah | Yang dikerjakan | Hasil yang dijelaskan |
 | --- | --- | --- |
 | Memuat data | Menggunakan manifest dan pipeline dari Hakim | Jumlah data per split, bentuk input, dan kesesuaian label |
-| Menentukan model | Memilih arsitektur dan menjelaskan alasannya | Rancangan model untuk tiga kelas |
+| Menentukan model | Menyiapkan MobileNetV2 dari nol untuk tiga kelas | Rancangan model dan konfigurasi input |
 | Menetapkan training | Menentukan loss, optimizer, learning rate, batch size, dan epoch | Konfigurasi eksperimen yang tercatat |
 | Melatih model | Menjalankan training dan memantau validation | Riwayat loss dan metrik train/validation |
 | Memilih model | Menggunakan hasil validation serta checkpoint; early stopping bila diperlukan | Model terbaik dengan kriteria pemilihan yang jelas |
@@ -131,7 +131,7 @@ Membangun, melatih, memilih, mengevaluasi, dan menyimpan model klasifikasi tiga 
 
 ### Kesepakatan eksperimen dan evaluasi
 
-- Transfer learning, misalnya menggunakan **MobileNetV2**, menjadi saran awal. Arsitektur dan framework akhirnya dipilih Deco serta dikoordinasikan dengan Hakim.
+- Model yang dipilih adalah **MobileNetV2 dari nol** (`weights=None`), tanpa bobot pretrained. Implementasinya menjadi tugas Deco; saat ini pilihan tersebut baru dicatat sebagai rencana.
 - Train digunakan untuk pelatihan; validation untuk memilih model dan pengaturan; test untuk evaluasi akhir.
 - Test tidak digunakan untuk memilih arsitektur, epoch, learning rate, atau pengaturan lain.
 - Kriteria model terbaik ditetapkan dan dicatat sebelum membandingkan hasil eksperimen.
