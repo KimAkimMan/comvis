@@ -1,0 +1,79 @@
+{
+  "executed_at_utc": "2026-12-30T11:22:07.731787+00:00",
+  "environment": {
+    "python": "3.14.10",
+    "Pillow": "13.0.0",
+    "numpy": "2.4.6",
+    "pandas": "3.0.3",
+    "scipy": "1.17.1",
+    "matplotlib": "3.11.2",
+    "ipython": "9.19.1",
+    "ipykernel": "7.4.0",
+    "nbformat": "5.11.1",
+    "nbclient": "0.11.0"
+  },
+  "seed": 42,
+  "dataset_fingerprint_sha256": "099b9b0cf8568a4664785a217afa6a6f33b23291d243f0a016ca3893ec322bc7",
+  "candidate_images": 709,
+  "readable_images": 709,
+  "unreadable_images": 0,
+  "non_image_files": [],
+  "class_counts": {
+    "leopard": 236,
+    "jaguar": 238,
+    "cheetah": 235
+  },
+  "class_percentages": {
+    "leopard": 33.2863,
+    "jaguar": 33.5684,
+    "cheetah": 33.1453
+  },
+  "imbalance_ratio": 1.0127659574468084,
+  "dimensions": [
+    {
+      "width": 224,
+      "height": 224,
+      "count": 709
+    }
+  ],
+  "formats": {
+    "JPEG": 709
+  },
+  "color_modes": {
+    "RGB": 709
+  },
+  "exact_byte_duplicate_groups": [],
+  "exact_pixel_duplicate_groups": [],
+  "perceptual_thresholds": {
+    "phash_max": 8,
+    "dhash_max": 6,
+    "rule": "pHash <= max OR dHash <= max; direct or horizontal-mirror comparison"
+  },
+  "automatic_candidate_pairs": 13,
+  "visual_additional_pairs": 3,
+  "total_candidate_pairs": 16,
+  "cross_class_candidate_pairs": 0,
+  "finding_rows": 57,
+  "unique_images_with_findings": 49,
+  "issue_counts": {
+    "kandidat_sumber_terkait": 32,
+    "watermark_teks": 9,
+    "label_meragukan": 7,
+    "latar_cutout": 5,
+    "multi_objek": 2,
+    "anotasi_buatan": 1,
+    "detail_visual_rendah": 1
+  },
+  "low_detail_quantile": 0.05,
+  "low_detail_threshold": 0.010198793908763737,
+  "low_detail_candidates": 36,
+  "contact_sheet_images": 709,
+  "manual_visual_note_rows": 25,
+  "stale_visual_note_rows": 0,
+  "provenance": "Sumber unduhan, pemilik foto, lisensi, dan pemrosesan sebelum diterima belum tersedia.",
+  "limitations": [
+    "Tinjauan visual bukan validasi taksonomi ahli.",
+    "Hash perseptual dan ambang kualitas heuristik; tidak menjamin seluruh masalah terdeteksi.",
+    "Tidak ada pembersihan final, koreksi label, split, augmentasi latihan, atau modeling."
+  ]
+}
