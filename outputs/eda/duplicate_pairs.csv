@@ -1,0 +1,17 @@
+filepath_a,filepath_b,class_a,class_b,cross_class,method,candidate_orientation,phash_distance,dhash_distance,mirror_phash_distance,mirror_dhash_distance,manual_match,review_status
+dataset/AFRICAN LEOPARD/096.jpg,dataset/AFRICAN LEOPARD/220.jpg,leopard,leopard,False,perceptual_candidate,direct,2,4,30,27,False,candidate_for_hakim
+dataset/CHEETAH/036.jpg,dataset/CHEETAH/155.jpg,cheetah,cheetah,False,perceptual_candidate,direct,4,1,30,28,False,candidate_for_hakim
+dataset/CHEETAH/044.jpg,dataset/CHEETAH/168.jpg,cheetah,cheetah,False,perceptual_candidate,direct,8,12,28,40,False,candidate_for_hakim
+dataset/CHEETAH/054.jpg,dataset/CHEETAH/067.jpg,cheetah,cheetah,False,perceptual_candidate,direct,10,6,30,33,False,candidate_for_hakim
+dataset/CHEETAH/057.jpg,dataset/CHEETAH/111.jpg,cheetah,cheetah,False,perceptual_candidate,direct,4,6,32,29,False,candidate_for_hakim
+dataset/CHEETAH/110.jpg,dataset/CHEETAH/164.jpg,cheetah,cheetah,False,perceptual_candidate,direct,8,14,34,38,False,candidate_for_hakim
+dataset/JAGUAR/052.jpg,dataset/JAGUAR/091.jpg,jaguar,jaguar,False,perceptual_candidate,direct,6,2,30,34,False,candidate_for_hakim
+dataset/JAGUAR/105.jpg,dataset/JAGUAR/111.jpg,jaguar,jaguar,False,perceptual_candidate,mirror,30,28,10,2,False,candidate_for_hakim
+dataset/JAGUAR/117.jpg,dataset/JAGUAR/185.jpg,jaguar,jaguar,False,perceptual_candidate,mirror,30,32,4,5,False,candidate_for_hakim
+dataset/JAGUAR/121.jpg,dataset/JAGUAR/184.jpg,jaguar,jaguar,False,perceptual_candidate,direct,10,6,38,24,False,candidate_for_hakim
+dataset/JAGUAR/130.jpg,dataset/JAGUAR/131.jpg,jaguar,jaguar,False,perceptual_candidate,mirror,32,23,0,0,False,candidate_for_hakim
+dataset/JAGUAR/150.jpg,dataset/JAGUAR/151.jpg,jaguar,jaguar,False,perceptual_candidate,mirror,30,10,0,0,False,candidate_for_hakim
+dataset/JAGUAR/176.jpg,dataset/JAGUAR/221.jpg,jaguar,jaguar,False,perceptual_candidate,direct,10,5,30,21,False,candidate_for_hakim
+dataset/AFRICAN LEOPARD/001.jpg,dataset/AFRICAN LEOPARD/215.jpg,leopard,leopard,False,visual_candidate,visual_only,22,23,30,27,True,candidate_for_hakim
+dataset/AFRICAN LEOPARD/002.jpg,dataset/AFRICAN LEOPARD/223.jpg,leopard,leopard,False,visual_candidate,visual_only,26,30,40,32,True,candidate_for_hakim
+dataset/JAGUAR/176.jpg,dataset/JAGUAR/208.jpg,jaguar,jaguar,False,visual_candidate,visual_only,36,19,18,12,True,candidate_for_hakim
