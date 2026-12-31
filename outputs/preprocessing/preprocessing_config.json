@@ -1,0 +1,128 @@
+{
+  "schema_version": 1,
+  "owner": "preprocessing_hakim_v1",
+  "seed": 42,
+  "split_ratios": {
+    "train": 0.7,
+    "val": 0.15,
+    "test": 0.15
+  },
+  "split_target_images": {
+    "train": 485,
+    "val": 104,
+    "test": 104
+  },
+  "split_actual_images": {
+    "train": 485,
+    "val": 104,
+    "test": 104
+  },
+  "split_actual_ratios": {
+    "train": 0.6998556998556998,
+    "val": 0.15007215007215008,
+    "test": 0.15007215007215008
+  },
+  "images_per_class_per_split": {
+    "train": {
+      "leopard": 159,
+      "jaguar": 164,
+      "cheetah": 162
+    },
+    "val": {
+      "leopard": 34,
+      "jaguar": 35,
+      "cheetah": 35
+    },
+    "test": {
+      "leopard": 34,
+      "jaguar": 35,
+      "cheetah": 35
+    }
+  },
+  "objects_per_class_per_split": {
+    "train": {
+      "leopard": 159,
+      "jaguar": 165,
+      "cheetah": 162
+    },
+    "val": {
+      "leopard": 34,
+      "cheetah": 36,
+      "jaguar": 35
+    },
+    "test": {
+      "leopard": 35,
+      "cheetah": 35,
+      "jaguar": 35
+    }
+  },
+  "split_method": "grouped_stratification_by_image_class_presence_then_local_improvement",
+  "split_authority": "data_manifest.csv",
+  "manifest_path_base": "project_root",
+  "dataset_path_base": "project_root",
+  "input_hashes": {
+    "inventory": "1077b07971339cc4d76460ca7265da3fa59cc6a254b8b53155a285a397e9c35b",
+    "findings": "ea4fe16c3d289afc80d0c2e5ccb6534dd4184257eadaf0e6c0e2f762d0363174",
+    "pairs": "827e3da975c35bf2af8c9422ba4d3f7426dfb3d87b984379e09892ec5e782d18",
+    "annotations": "400ab00f926a7a03ba85ca7476741a28a29b1a7b64c8bfbe4fea7203a4e31454",
+    "groups": "62c654139d2818bcfc7155675900b6a123ea9f55e2b85b820e28ff6ef192b1a3"
+  },
+  "input_paths": {
+    "inventory": "outputs/eda/image_inventory.csv",
+    "findings": "outputs/eda/temuan_eda.csv",
+    "pairs": "outputs/eda/duplicate_pairs.csv",
+    "annotations": "preprocessing_hakim/annotations.json",
+    "groups": "preprocessing_hakim/related_groups.json"
+  },
+  "input": {
+    "color_mode": "RGB",
+    "imgsz": 640,
+    "stored_resolution": "source",
+    "runtime_geometry": "Ultralytics resize/letterbox beserta bounding box",
+    "normalization": "Ultralytics uint8 RGB ke float /255, satu kali"
+  },
+  "train_args": {
+    "imgsz": 640,
+    "seed": 42,
+    "deterministic": true,
+    "hsv_h": 0.015,
+    "hsv_s": 0.4,
+    "hsv_v": 0.3,
+    "degrees": 5.0,
+    "translate": 0.05,
+    "scale": 0.1,
+    "shear": 0.0,
+    "perspective": 0.0,
+    "fliplr": 0.5,
+    "flipud": 0.0,
+    "mosaic": 0.0,
+    "mixup": 0.0,
+    "cutmix": 0.0,
+    "copy_paste": 0.0,
+    "bgr": 0.0
+  },
+  "evaluation_args": {
+    "imgsz": 640,
+    "augment": false,
+    "rect": true
+  },
+  "augmentation_scope": "train_only_runtime_after_split",
+  "modeling_reference": {
+    "architecture": "yolo26n.yaml",
+    "pretrained": false,
+    "training_executed": false
+  },
+  "annotations": {
+    "method": "assistant_visual_review_of_source_images",
+    "human_reviewed": false,
+    "objects": 696
+  },
+  "limitations": [
+    "Anotasi visual awal oleh asisten, belum diperiksa manusia atau ahli taksonomi.",
+    "Batas kotak dan objek tertutup/bertumpuk masih dapat memerlukan penyempurnaan.",
+    "Label folder dipertahankan selain koreksi eksplisit. Kesalahan kelas lain dapat tersisa.",
+    "Pengelompokan foto terkait bersifat konservatif, tanpa metadata fotografer/sumber asli.",
+    "Resolusi sumber 224 x 224 membatasi detail. Resize 640 tidak menambah informasi."
+  ],
+  "dataset_fingerprint": "8bc8f1b3ae66fea6c90223b5a9ed95dccde74a9c8729b69df756fb4fbfbbfd10"
+}

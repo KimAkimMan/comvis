@@ -1,0 +1,3 @@
+-r requirements.txt
+# Versi yang dipakai untuk memeriksa dataloader dan augmentasi.
+ultralytics==8.4.268

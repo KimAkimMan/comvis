@@ -1,0 +1,694 @@
+source_filepath,split,overlay_page,position,review_status,human_reviewed
+dataset/AFRICAN LEOPARD/001.jpg,train,outputs/preprocessing/annotation_overlays/train_01.jpg,1,assistant_visual_initial,False
+dataset/AFRICAN LEOPARD/002.jpg,train,outputs/preprocessing/annotation_overlays/train_01.jpg,2,assistant_visual_initial,False
+dataset/AFRICAN LEOPARD/003.jpg,train,outputs/preprocessing/annotation_overlays/train_01.jpg,3,assistant_visual_initial,False
+dataset/AFRICAN LEOPARD/004.jpg,train,outputs/preprocessing/annotation_overlays/train_01.jpg,4,assistant_visual_initial,False
+dataset/AFRICAN LEOPARD/005.jpg,train,outputs/preprocessing/annotation_overlays/train_01.jpg,5,assistant_visual_initial,False
+dataset/AFRICAN LEOPARD/007.jpg,train,outputs/preprocessing/annotation_overlays/train_01.jpg,6,assistant_visual_initial,False
+dataset/AFRICAN LEOPARD/008.jpg,train,outputs/preprocessing/annotation_overlays/train_01.jpg,7,assistant_visual_initial,False
+dataset/AFRICAN LEOPARD/009.jpg,train,outputs/preprocessing/annotation_overlays/train_01.jpg,8,assistant_visual_initial,False
+dataset/AFRICAN LEOPARD/011.jpg,train,outputs/preprocessing/annotation_overlays/train_01.jpg,9,assistant_visual_initial,False
+dataset/AFRICAN LEOPARD/014.jpg,train,outputs/preprocessing/annotation_overlays/train_01.jpg,10,assistant_visual_initial,False
+dataset/AFRICAN LEOPARD/015.jpg,train,outputs/preprocessing/annotation_overlays/train_01.jpg,11,assistant_visual_initial,False
+dataset/AFRICAN LEOPARD/016.jpg,train,outputs/preprocessing/annotation_overlays/train_01.jpg,12,assistant_visual_initial,False
+dataset/AFRICAN LEOPARD/018.jpg,train,outputs/preprocessing/annotation_overlays/train_01.jpg,13,assistant_visual_initial,False
+dataset/AFRICAN LEOPARD/019.jpg,train,outputs/preprocessing/annotation_overlays/train_01.jpg,14,assistant_visual_initial,False
+dataset/AFRICAN LEOPARD/021.jpg,train,outputs/preprocessing/annotation_overlays/train_01.jpg,15,assistant_visual_initial,False
+dataset/AFRICAN LEOPARD/022.jpg,train,outputs/preprocessing/annotation_overlays/train_01.jpg,16,assistant_visual_initial,False
+dataset/AFRICAN LEOPARD/024.jpg,train,outputs/preprocessing/annotation_overlays/train_02.jpg,1,assistant_visual_initial,False
+dataset/AFRICAN LEOPARD/026.jpg,train,outputs/preprocessing/annotation_overlays/train_02.jpg,2,assistant_visual_initial,False
+dataset/AFRICAN LEOPARD/027.jpg,train,outputs/preprocessing/annotation_overlays/train_02.jpg,3,assistant_visual_initial,False
+dataset/AFRICAN LEOPARD/029.jpg,train,outputs/preprocessing/annotation_overlays/train_02.jpg,4,assistant_visual_initial,False
+dataset/AFRICAN LEOPARD/030.jpg,train,outputs/preprocessing/annotation_overlays/train_02.jpg,5,assistant_visual_initial,False
+dataset/AFRICAN LEOPARD/031.jpg,train,outputs/preprocessing/annotation_overlays/train_02.jpg,6,assistant_visual_initial,False
+dataset/AFRICAN LEOPARD/032.jpg,train,outputs/preprocessing/annotation_overlays/train_02.jpg,7,assistant_visual_initial,False
+dataset/AFRICAN LEOPARD/033.jpg,train,outputs/preprocessing/annotation_overlays/train_02.jpg,8,assistant_visual_initial,False
+dataset/AFRICAN LEOPARD/035.jpg,train,outputs/preprocessing/annotation_overlays/train_02.jpg,9,assistant_visual_initial,False
+dataset/AFRICAN LEOPARD/036.jpg,train,outputs/preprocessing/annotation_overlays/train_02.jpg,10,assistant_visual_initial,False
+dataset/AFRICAN LEOPARD/037.jpg,train,outputs/preprocessing/annotation_overlays/train_02.jpg,11,assistant_visual_initial,False
+dataset/AFRICAN LEOPARD/038.jpg,train,outputs/preprocessing/annotation_overlays/train_02.jpg,12,assistant_visual_initial,False
+dataset/AFRICAN LEOPARD/040.jpg,train,outputs/preprocessing/annotation_overlays/train_02.jpg,13,assistant_visual_initial,False
+dataset/AFRICAN LEOPARD/041.jpg,train,outputs/preprocessing/annotation_overlays/train_02.jpg,14,assistant_visual_initial,False
+dataset/AFRICAN LEOPARD/042.jpg,train,outputs/preprocessing/annotation_overlays/train_02.jpg,15,assistant_visual_initial,False
+dataset/AFRICAN LEOPARD/043.jpg,train,outputs/preprocessing/annotation_overlays/train_02.jpg,16,assistant_visual_initial,False
+dataset/AFRICAN LEOPARD/048.jpg,train,outputs/preprocessing/annotation_overlays/train_03.jpg,1,assistant_visual_initial,False
+dataset/AFRICAN LEOPARD/049.jpg,train,outputs/preprocessing/annotation_overlays/train_03.jpg,2,assistant_visual_initial,False
+dataset/AFRICAN LEOPARD/053.jpg,train,outputs/preprocessing/annotation_overlays/train_03.jpg,3,assistant_visual_initial,False
+dataset/AFRICAN LEOPARD/054.jpg,train,outputs/preprocessing/annotation_overlays/train_03.jpg,4,assistant_visual_initial,False
+dataset/AFRICAN LEOPARD/055.jpg,train,outputs/preprocessing/annotation_overlays/train_03.jpg,5,assistant_visual_initial,False
+dataset/AFRICAN LEOPARD/057.jpg,train,outputs/preprocessing/annotation_overlays/train_03.jpg,6,assistant_visual_initial,False
+dataset/AFRICAN LEOPARD/060.jpg,train,outputs/preprocessing/annotation_overlays/train_03.jpg,7,assistant_visual_initial,False
+dataset/AFRICAN LEOPARD/062.jpg,train,outputs/preprocessing/annotation_overlays/train_03.jpg,8,assistant_visual_initial,False
+dataset/AFRICAN LEOPARD/065.jpg,train,outputs/preprocessing/annotation_overlays/train_03.jpg,9,assistant_visual_initial,False
+dataset/AFRICAN LEOPARD/066.jpg,train,outputs/preprocessing/annotation_overlays/train_03.jpg,10,assistant_visual_initial,False
+dataset/AFRICAN LEOPARD/068.jpg,train,outputs/preprocessing/annotation_overlays/train_03.jpg,11,assistant_visual_initial,False
+dataset/AFRICAN LEOPARD/069.jpg,train,outputs/preprocessing/annotation_overlays/train_03.jpg,12,assistant_visual_initial,False
+dataset/AFRICAN LEOPARD/070.jpg,train,outputs/preprocessing/annotation_overlays/train_03.jpg,13,assistant_visual_initial,False
+dataset/AFRICAN LEOPARD/071.jpg,train,outputs/preprocessing/annotation_overlays/train_03.jpg,14,assistant_visual_initial,False
+dataset/AFRICAN LEOPARD/072.jpg,train,outputs/preprocessing/annotation_overlays/train_03.jpg,15,assistant_visual_initial,False
+dataset/AFRICAN LEOPARD/073.jpg,train,outputs/preprocessing/annotation_overlays/train_03.jpg,16,assistant_visual_initial,False
+dataset/AFRICAN LEOPARD/075.jpg,train,outputs/preprocessing/annotation_overlays/train_04.jpg,1,assistant_visual_initial,False
+dataset/AFRICAN LEOPARD/077.jpg,train,outputs/preprocessing/annotation_overlays/train_04.jpg,2,assistant_visual_initial,False
+dataset/AFRICAN LEOPARD/078.jpg,train,outputs/preprocessing/annotation_overlays/train_04.jpg,3,assistant_visual_initial,False
+dataset/AFRICAN LEOPARD/079.jpg,train,outputs/preprocessing/annotation_overlays/train_04.jpg,4,assistant_visual_initial,False
+dataset/AFRICAN LEOPARD/080.jpg,train,outputs/preprocessing/annotation_overlays/train_04.jpg,5,assistant_visual_initial,False
+dataset/AFRICAN LEOPARD/081.jpg,train,outputs/preprocessing/annotation_overlays/train_04.jpg,6,assistant_visual_initial,False
+dataset/AFRICAN LEOPARD/082.jpg,train,outputs/preprocessing/annotation_overlays/train_04.jpg,7,assistant_visual_initial,False
+dataset/AFRICAN LEOPARD/084.jpg,train,outputs/preprocessing/annotation_overlays/train_04.jpg,8,assistant_visual_initial,False
+dataset/AFRICAN LEOPARD/085.jpg,train,outputs/preprocessing/annotation_overlays/train_04.jpg,9,assistant_visual_initial,False
+dataset/AFRICAN LEOPARD/086.jpg,train,outputs/preprocessing/annotation_overlays/train_04.jpg,10,assistant_visual_initial,False
+dataset/AFRICAN LEOPARD/087.jpg,train,outputs/preprocessing/annotation_overlays/train_04.jpg,11,assistant_visual_initial,False
+dataset/AFRICAN LEOPARD/088.jpg,train,outputs/preprocessing/annotation_overlays/train_04.jpg,12,assistant_visual_initial,False
+dataset/AFRICAN LEOPARD/089.jpg,train,outputs/preprocessing/annotation_overlays/train_04.jpg,13,assistant_visual_initial,False
+dataset/AFRICAN LEOPARD/090.jpg,train,outputs/preprocessing/annotation_overlays/train_04.jpg,14,assistant_visual_initial,False
+dataset/AFRICAN LEOPARD/091.jpg,train,outputs/preprocessing/annotation_overlays/train_04.jpg,15,assistant_visual_initial,False
+dataset/AFRICAN LEOPARD/094.jpg,train,outputs/preprocessing/annotation_overlays/train_04.jpg,16,assistant_visual_initial,False
+dataset/AFRICAN LEOPARD/095.jpg,train,outputs/preprocessing/annotation_overlays/train_05.jpg,1,assistant_visual_initial,False
+dataset/AFRICAN LEOPARD/098.jpg,train,outputs/preprocessing/annotation_overlays/train_05.jpg,2,assistant_visual_initial,False
+dataset/AFRICAN LEOPARD/099.jpg,train,outputs/preprocessing/annotation_overlays/train_05.jpg,3,assistant_visual_initial,False
+dataset/AFRICAN LEOPARD/101.jpg,train,outputs/preprocessing/annotation_overlays/train_05.jpg,4,assistant_visual_initial,False
+dataset/AFRICAN LEOPARD/102.jpg,train,outputs/preprocessing/annotation_overlays/train_05.jpg,5,assistant_visual_initial,False
+dataset/AFRICAN LEOPARD/103.jpg,train,outputs/preprocessing/annotation_overlays/train_05.jpg,6,assistant_visual_initial,False
+dataset/AFRICAN LEOPARD/104.jpg,train,outputs/preprocessing/annotation_overlays/train_05.jpg,7,assistant_visual_initial,False
+dataset/AFRICAN LEOPARD/105.jpg,train,outputs/preprocessing/annotation_overlays/train_05.jpg,8,assistant_visual_initial,False
+dataset/AFRICAN LEOPARD/108.jpg,train,outputs/preprocessing/annotation_overlays/train_05.jpg,9,assistant_visual_initial,False
+dataset/AFRICAN LEOPARD/109.jpg,train,outputs/preprocessing/annotation_overlays/train_05.jpg,10,assistant_visual_initial,False
+dataset/AFRICAN LEOPARD/110.jpg,train,outputs/preprocessing/annotation_overlays/train_05.jpg,11,assistant_visual_initial,False
+dataset/AFRICAN LEOPARD/111.jpg,train,outputs/preprocessing/annotation_overlays/train_05.jpg,12,assistant_visual_initial,False
+dataset/AFRICAN LEOPARD/113.jpg,train,outputs/preprocessing/annotation_overlays/train_05.jpg,13,assistant_visual_initial,False
+dataset/AFRICAN LEOPARD/114.jpg,train,outputs/preprocessing/annotation_overlays/train_05.jpg,14,assistant_visual_initial,False
+dataset/AFRICAN LEOPARD/116.jpg,train,outputs/preprocessing/annotation_overlays/train_05.jpg,15,assistant_visual_initial,False
+dataset/AFRICAN LEOPARD/117.jpg,train,outputs/preprocessing/annotation_overlays/train_05.jpg,16,assistant_visual_initial,False
+dataset/AFRICAN LEOPARD/120.jpg,train,outputs/preprocessing/annotation_overlays/train_06.jpg,1,assistant_visual_initial,False
+dataset/AFRICAN LEOPARD/123.jpg,train,outputs/preprocessing/annotation_overlays/train_06.jpg,2,assistant_visual_initial,False
+dataset/AFRICAN LEOPARD/124.jpg,train,outputs/preprocessing/annotation_overlays/train_06.jpg,3,assistant_visual_initial,False
+dataset/AFRICAN LEOPARD/126.jpg,train,outputs/preprocessing/annotation_overlays/train_06.jpg,4,assistant_visual_initial,False
+dataset/AFRICAN LEOPARD/129.jpg,train,outputs/preprocessing/annotation_overlays/train_06.jpg,5,assistant_visual_initial,False
+dataset/AFRICAN LEOPARD/130.jpg,train,outputs/preprocessing/annotation_overlays/train_06.jpg,6,assistant_visual_initial,False
+dataset/AFRICAN LEOPARD/132.jpg,train,outputs/preprocessing/annotation_overlays/train_06.jpg,7,assistant_visual_initial,False
+dataset/AFRICAN LEOPARD/137.jpg,train,outputs/preprocessing/annotation_overlays/train_06.jpg,8,assistant_visual_initial,False
+dataset/AFRICAN LEOPARD/138.jpg,train,outputs/preprocessing/annotation_overlays/train_06.jpg,9,assistant_visual_initial,False
+dataset/AFRICAN LEOPARD/139.jpg,train,outputs/preprocessing/annotation_overlays/train_06.jpg,10,assistant_visual_initial,False
+dataset/AFRICAN LEOPARD/140.jpg,train,outputs/preprocessing/annotation_overlays/train_06.jpg,11,assistant_visual_initial,False
+dataset/AFRICAN LEOPARD/141.jpg,train,outputs/preprocessing/annotation_overlays/train_06.jpg,12,assistant_visual_initial,False
+dataset/AFRICAN LEOPARD/142.jpg,train,outputs/preprocessing/annotation_overlays/train_06.jpg,13,assistant_visual_initial,False
+dataset/AFRICAN LEOPARD/143.jpg,train,outputs/preprocessing/annotation_overlays/train_06.jpg,14,assistant_visual_initial,False
+dataset/AFRICAN LEOPARD/144.jpg,train,outputs/preprocessing/annotation_overlays/train_06.jpg,15,assistant_visual_initial,False
+dataset/AFRICAN LEOPARD/146.jpg,train,outputs/preprocessing/annotation_overlays/train_06.jpg,16,assistant_visual_initial,False
+dataset/AFRICAN LEOPARD/147.jpg,train,outputs/preprocessing/annotation_overlays/train_07.jpg,1,assistant_visual_initial,False
+dataset/AFRICAN LEOPARD/148.jpg,train,outputs/preprocessing/annotation_overlays/train_07.jpg,2,assistant_visual_initial,False
+dataset/AFRICAN LEOPARD/150.jpg,train,outputs/preprocessing/annotation_overlays/train_07.jpg,3,assistant_visual_initial,False
+dataset/AFRICAN LEOPARD/151.jpg,train,outputs/preprocessing/annotation_overlays/train_07.jpg,4,assistant_visual_initial,False
+dataset/AFRICAN LEOPARD/152.jpg,train,outputs/preprocessing/annotation_overlays/train_07.jpg,5,assistant_visual_initial,False
+dataset/AFRICAN LEOPARD/153.jpg,train,outputs/preprocessing/annotation_overlays/train_07.jpg,6,assistant_visual_initial,False
+dataset/AFRICAN LEOPARD/156.jpg,train,outputs/preprocessing/annotation_overlays/train_07.jpg,7,assistant_visual_initial,False
+dataset/AFRICAN LEOPARD/157.jpg,train,outputs/preprocessing/annotation_overlays/train_07.jpg,8,assistant_visual_initial,False
+dataset/AFRICAN LEOPARD/158.jpg,train,outputs/preprocessing/annotation_overlays/train_07.jpg,9,assistant_visual_initial,False
+dataset/AFRICAN LEOPARD/159.jpg,train,outputs/preprocessing/annotation_overlays/train_07.jpg,10,assistant_visual_initial,False
+dataset/AFRICAN LEOPARD/160.jpg,train,outputs/preprocessing/annotation_overlays/train_07.jpg,11,assistant_visual_initial,False
+dataset/AFRICAN LEOPARD/161.jpg,train,outputs/preprocessing/annotation_overlays/train_07.jpg,12,assistant_visual_initial,False
+dataset/AFRICAN LEOPARD/162.jpg,train,outputs/preprocessing/annotation_overlays/train_07.jpg,13,assistant_visual_initial,False
+dataset/AFRICAN LEOPARD/164.jpg,train,outputs/preprocessing/annotation_overlays/train_07.jpg,14,assistant_visual_initial,False
+dataset/AFRICAN LEOPARD/165.jpg,train,outputs/preprocessing/annotation_overlays/train_07.jpg,15,assistant_visual_initial,False
+dataset/AFRICAN LEOPARD/166.jpg,train,outputs/preprocessing/annotation_overlays/train_07.jpg,16,assistant_visual_initial,False
+dataset/AFRICAN LEOPARD/169.jpg,train,outputs/preprocessing/annotation_overlays/train_08.jpg,1,assistant_visual_initial,False
+dataset/AFRICAN LEOPARD/171.jpg,train,outputs/preprocessing/annotation_overlays/train_08.jpg,2,assistant_visual_initial,False
+dataset/AFRICAN LEOPARD/173.jpg,train,outputs/preprocessing/annotation_overlays/train_08.jpg,3,assistant_visual_initial,False
+dataset/AFRICAN LEOPARD/175.jpg,train,outputs/preprocessing/annotation_overlays/train_08.jpg,4,assistant_visual_initial,False
+dataset/AFRICAN LEOPARD/177.jpg,train,outputs/preprocessing/annotation_overlays/train_08.jpg,5,assistant_visual_initial,False
+dataset/AFRICAN LEOPARD/178.jpg,train,outputs/preprocessing/annotation_overlays/train_08.jpg,6,assistant_visual_initial,False
+dataset/AFRICAN LEOPARD/179.jpg,train,outputs/preprocessing/annotation_overlays/train_08.jpg,7,assistant_visual_initial,False
+dataset/AFRICAN LEOPARD/181.jpg,train,outputs/preprocessing/annotation_overlays/train_08.jpg,8,assistant_visual_initial,False
+dataset/AFRICAN LEOPARD/182.jpg,train,outputs/preprocessing/annotation_overlays/train_08.jpg,9,assistant_visual_initial,False
+dataset/AFRICAN LEOPARD/183.jpg,train,outputs/preprocessing/annotation_overlays/train_08.jpg,10,assistant_visual_initial,False
+dataset/AFRICAN LEOPARD/184.jpg,train,outputs/preprocessing/annotation_overlays/train_08.jpg,11,assistant_visual_initial,False
+dataset/AFRICAN LEOPARD/185.jpg,train,outputs/preprocessing/annotation_overlays/train_08.jpg,12,assistant_visual_initial,False
+dataset/AFRICAN LEOPARD/186.jpg,train,outputs/preprocessing/annotation_overlays/train_08.jpg,13,assistant_visual_initial,False
+dataset/AFRICAN LEOPARD/187.jpg,train,outputs/preprocessing/annotation_overlays/train_08.jpg,14,assistant_visual_initial,False
+dataset/AFRICAN LEOPARD/188.jpg,train,outputs/preprocessing/annotation_overlays/train_08.jpg,15,assistant_visual_initial,False
+dataset/AFRICAN LEOPARD/190.jpg,train,outputs/preprocessing/annotation_overlays/train_08.jpg,16,assistant_visual_initial,False
+dataset/AFRICAN LEOPARD/192.jpg,train,outputs/preprocessing/annotation_overlays/train_09.jpg,1,assistant_visual_initial,False
+dataset/AFRICAN LEOPARD/193.jpg,train,outputs/preprocessing/annotation_overlays/train_09.jpg,2,assistant_visual_initial,False
+dataset/AFRICAN LEOPARD/195.jpg,train,outputs/preprocessing/annotation_overlays/train_09.jpg,3,assistant_visual_initial,False
+dataset/AFRICAN LEOPARD/196.jpg,train,outputs/preprocessing/annotation_overlays/train_09.jpg,4,assistant_visual_initial,False
+dataset/AFRICAN LEOPARD/197.jpg,train,outputs/preprocessing/annotation_overlays/train_09.jpg,5,assistant_visual_initial,False
+dataset/AFRICAN LEOPARD/199.jpg,train,outputs/preprocessing/annotation_overlays/train_09.jpg,6,assistant_visual_initial,False
+dataset/AFRICAN LEOPARD/200.jpg,train,outputs/preprocessing/annotation_overlays/train_09.jpg,7,assistant_visual_initial,False
+dataset/AFRICAN LEOPARD/202.jpg,train,outputs/preprocessing/annotation_overlays/train_09.jpg,8,assistant_visual_initial,False
+dataset/AFRICAN LEOPARD/203.jpg,train,outputs/preprocessing/annotation_overlays/train_09.jpg,9,assistant_visual_initial,False
+dataset/AFRICAN LEOPARD/204.jpg,train,outputs/preprocessing/annotation_overlays/train_09.jpg,10,assistant_visual_initial,False
+dataset/AFRICAN LEOPARD/205.jpg,train,outputs/preprocessing/annotation_overlays/train_09.jpg,11,assistant_visual_initial,False
+dataset/AFRICAN LEOPARD/206.jpg,train,outputs/preprocessing/annotation_overlays/train_09.jpg,12,assistant_visual_initial,False
+dataset/AFRICAN LEOPARD/207.jpg,train,outputs/preprocessing/annotation_overlays/train_09.jpg,13,assistant_visual_initial,False
+dataset/AFRICAN LEOPARD/208.jpg,train,outputs/preprocessing/annotation_overlays/train_09.jpg,14,assistant_visual_initial,False
+dataset/AFRICAN LEOPARD/209.jpg,train,outputs/preprocessing/annotation_overlays/train_09.jpg,15,assistant_visual_initial,False
+dataset/AFRICAN LEOPARD/212.jpg,train,outputs/preprocessing/annotation_overlays/train_09.jpg,16,assistant_visual_initial,False
+dataset/AFRICAN LEOPARD/214.jpg,train,outputs/preprocessing/annotation_overlays/train_10.jpg,1,assistant_visual_initial,False
+dataset/AFRICAN LEOPARD/215.jpg,train,outputs/preprocessing/annotation_overlays/train_10.jpg,2,assistant_visual_initial,False
+dataset/AFRICAN LEOPARD/216.jpg,train,outputs/preprocessing/annotation_overlays/train_10.jpg,3,assistant_visual_initial,False
+dataset/AFRICAN LEOPARD/217.jpg,train,outputs/preprocessing/annotation_overlays/train_10.jpg,4,assistant_visual_initial,False
+dataset/AFRICAN LEOPARD/218.jpg,train,outputs/preprocessing/annotation_overlays/train_10.jpg,5,assistant_visual_initial,False
+dataset/AFRICAN LEOPARD/219.jpg,train,outputs/preprocessing/annotation_overlays/train_10.jpg,6,assistant_visual_initial,False
+dataset/AFRICAN LEOPARD/221.jpg,train,outputs/preprocessing/annotation_overlays/train_10.jpg,7,assistant_visual_initial,False
+dataset/AFRICAN LEOPARD/223.jpg,train,outputs/preprocessing/annotation_overlays/train_10.jpg,8,assistant_visual_initial,False
+dataset/AFRICAN LEOPARD/224.jpg,train,outputs/preprocessing/annotation_overlays/train_10.jpg,9,assistant_visual_initial,False
+dataset/AFRICAN LEOPARD/226.jpg,train,outputs/preprocessing/annotation_overlays/train_10.jpg,10,assistant_visual_initial,False
+dataset/AFRICAN LEOPARD/228.jpg,train,outputs/preprocessing/annotation_overlays/train_10.jpg,11,assistant_visual_initial,False
+dataset/AFRICAN LEOPARD/229.jpg,train,outputs/preprocessing/annotation_overlays/train_10.jpg,12,assistant_visual_initial,False
+dataset/AFRICAN LEOPARD/230.jpg,train,outputs/preprocessing/annotation_overlays/train_10.jpg,13,assistant_visual_initial,False
+dataset/AFRICAN LEOPARD/233.jpg,train,outputs/preprocessing/annotation_overlays/train_10.jpg,14,assistant_visual_initial,False
+dataset/AFRICAN LEOPARD/234.jpg,train,outputs/preprocessing/annotation_overlays/train_10.jpg,15,assistant_visual_initial,False
+dataset/AFRICAN LEOPARD/235.jpg,train,outputs/preprocessing/annotation_overlays/train_10.jpg,16,assistant_visual_initial,False
+dataset/AFRICAN LEOPARD/236.jpg,train,outputs/preprocessing/annotation_overlays/train_11.jpg,1,assistant_visual_initial,False
+dataset/CHEETAH/004.jpg,train,outputs/preprocessing/annotation_overlays/train_11.jpg,2,assistant_visual_initial,False
+dataset/CHEETAH/005.jpg,train,outputs/preprocessing/annotation_overlays/train_11.jpg,3,assistant_visual_initial,False
+dataset/CHEETAH/006.jpg,train,outputs/preprocessing/annotation_overlays/train_11.jpg,4,assistant_visual_initial,False
+dataset/CHEETAH/007.jpg,train,outputs/preprocessing/annotation_overlays/train_11.jpg,5,assistant_visual_initial,False
+dataset/CHEETAH/008.jpg,train,outputs/preprocessing/annotation_overlays/train_11.jpg,6,assistant_visual_initial,False
+dataset/CHEETAH/009.jpg,train,outputs/preprocessing/annotation_overlays/train_11.jpg,7,assistant_visual_initial,False
+dataset/CHEETAH/012.jpg,train,outputs/preprocessing/annotation_overlays/train_11.jpg,8,assistant_visual_initial,False
+dataset/CHEETAH/013.jpg,train,outputs/preprocessing/annotation_overlays/train_11.jpg,9,assistant_visual_initial,False
+dataset/CHEETAH/014.jpg,train,outputs/preprocessing/annotation_overlays/train_11.jpg,10,assistant_visual_initial,False
+dataset/CHEETAH/016.jpg,train,outputs/preprocessing/annotation_overlays/train_11.jpg,11,assistant_visual_initial,False
+dataset/CHEETAH/017.jpg,train,outputs/preprocessing/annotation_overlays/train_11.jpg,12,assistant_visual_initial,False
+dataset/CHEETAH/019.jpg,train,outputs/preprocessing/annotation_overlays/train_11.jpg,13,assistant_visual_initial,False
+dataset/CHEETAH/022.jpg,train,outputs/preprocessing/annotation_overlays/train_11.jpg,14,assistant_visual_initial,False
+dataset/CHEETAH/023.jpg,train,outputs/preprocessing/annotation_overlays/train_11.jpg,15,assistant_visual_initial,False
+dataset/CHEETAH/024.jpg,train,outputs/preprocessing/annotation_overlays/train_11.jpg,16,assistant_visual_initial,False
+dataset/CHEETAH/025.jpg,train,outputs/preprocessing/annotation_overlays/train_12.jpg,1,assistant_visual_initial,False
+dataset/CHEETAH/027.jpg,train,outputs/preprocessing/annotation_overlays/train_12.jpg,2,assistant_visual_initial,False
+dataset/CHEETAH/029.jpg,train,outputs/preprocessing/annotation_overlays/train_12.jpg,3,assistant_visual_initial,False
+dataset/CHEETAH/030.jpg,train,outputs/preprocessing/annotation_overlays/train_12.jpg,4,assistant_visual_initial,False
+dataset/CHEETAH/031.jpg,train,outputs/preprocessing/annotation_overlays/train_12.jpg,5,assistant_visual_initial,False
+dataset/CHEETAH/032.jpg,train,outputs/preprocessing/annotation_overlays/train_12.jpg,6,assistant_visual_initial,False
+dataset/CHEETAH/033.jpg,train,outputs/preprocessing/annotation_overlays/train_12.jpg,7,assistant_visual_initial,False
+dataset/CHEETAH/034.jpg,train,outputs/preprocessing/annotation_overlays/train_12.jpg,8,assistant_visual_initial,False
+dataset/CHEETAH/035.jpg,train,outputs/preprocessing/annotation_overlays/train_12.jpg,9,assistant_visual_initial,False
+dataset/CHEETAH/036.jpg,train,outputs/preprocessing/annotation_overlays/train_12.jpg,10,assistant_visual_initial,False
+dataset/CHEETAH/038.jpg,train,outputs/preprocessing/annotation_overlays/train_12.jpg,11,assistant_visual_initial,False
+dataset/CHEETAH/039.jpg,train,outputs/preprocessing/annotation_overlays/train_12.jpg,12,assistant_visual_initial,False
+dataset/CHEETAH/040.jpg,train,outputs/preprocessing/annotation_overlays/train_12.jpg,13,assistant_visual_initial,False
+dataset/CHEETAH/042.jpg,train,outputs/preprocessing/annotation_overlays/train_12.jpg,14,assistant_visual_initial,False
+dataset/CHEETAH/043.jpg,train,outputs/preprocessing/annotation_overlays/train_12.jpg,15,assistant_visual_initial,False
+dataset/CHEETAH/045.jpg,train,outputs/preprocessing/annotation_overlays/train_12.jpg,16,assistant_visual_initial,False
+dataset/CHEETAH/046.jpg,train,outputs/preprocessing/annotation_overlays/train_13.jpg,1,assistant_visual_initial,False
+dataset/CHEETAH/048.jpg,train,outputs/preprocessing/annotation_overlays/train_13.jpg,2,assistant_visual_initial,False
+dataset/CHEETAH/049.jpg,train,outputs/preprocessing/annotation_overlays/train_13.jpg,3,assistant_visual_initial,False
+dataset/CHEETAH/050.jpg,train,outputs/preprocessing/annotation_overlays/train_13.jpg,4,assistant_visual_initial,False
+dataset/CHEETAH/051.jpg,train,outputs/preprocessing/annotation_overlays/train_13.jpg,5,assistant_visual_initial,False
+dataset/CHEETAH/052.jpg,train,outputs/preprocessing/annotation_overlays/train_13.jpg,6,assistant_visual_initial,False
+dataset/CHEETAH/053.jpg,train,outputs/preprocessing/annotation_overlays/train_13.jpg,7,assistant_visual_initial,False
+dataset/CHEETAH/054.jpg,train,outputs/preprocessing/annotation_overlays/train_13.jpg,8,assistant_visual_initial,False
+dataset/CHEETAH/055.jpg,train,outputs/preprocessing/annotation_overlays/train_13.jpg,9,assistant_visual_initial,False
+dataset/CHEETAH/056.jpg,train,outputs/preprocessing/annotation_overlays/train_13.jpg,10,assistant_visual_initial,False
+dataset/CHEETAH/057.jpg,train,outputs/preprocessing/annotation_overlays/train_13.jpg,11,assistant_visual_initial,False
+dataset/CHEETAH/058.jpg,train,outputs/preprocessing/annotation_overlays/train_13.jpg,12,assistant_visual_initial,False
+dataset/CHEETAH/060.jpg,train,outputs/preprocessing/annotation_overlays/train_13.jpg,13,assistant_visual_initial,False
+dataset/CHEETAH/061.jpg,train,outputs/preprocessing/annotation_overlays/train_13.jpg,14,assistant_visual_initial,False
+dataset/CHEETAH/062.jpg,train,outputs/preprocessing/annotation_overlays/train_13.jpg,15,assistant_visual_initial,False
+dataset/CHEETAH/065.jpg,train,outputs/preprocessing/annotation_overlays/train_13.jpg,16,assistant_visual_initial,False
+dataset/CHEETAH/067.jpg,train,outputs/preprocessing/annotation_overlays/train_14.jpg,1,assistant_visual_initial,False
+dataset/CHEETAH/069.jpg,train,outputs/preprocessing/annotation_overlays/train_14.jpg,2,assistant_visual_initial,False
+dataset/CHEETAH/070.jpg,train,outputs/preprocessing/annotation_overlays/train_14.jpg,3,assistant_visual_initial,False
+dataset/CHEETAH/071.jpg,train,outputs/preprocessing/annotation_overlays/train_14.jpg,4,assistant_visual_initial,False
+dataset/CHEETAH/072.jpg,train,outputs/preprocessing/annotation_overlays/train_14.jpg,5,assistant_visual_initial,False
+dataset/CHEETAH/074.jpg,train,outputs/preprocessing/annotation_overlays/train_14.jpg,6,assistant_visual_initial,False
+dataset/CHEETAH/075.jpg,train,outputs/preprocessing/annotation_overlays/train_14.jpg,7,assistant_visual_initial,False
+dataset/CHEETAH/076.jpg,train,outputs/preprocessing/annotation_overlays/train_14.jpg,8,assistant_visual_initial,False
+dataset/CHEETAH/077.jpg,train,outputs/preprocessing/annotation_overlays/train_14.jpg,9,assistant_visual_initial,False
+dataset/CHEETAH/078.jpg,train,outputs/preprocessing/annotation_overlays/train_14.jpg,10,assistant_visual_initial,False
+dataset/CHEETAH/079.jpg,train,outputs/preprocessing/annotation_overlays/train_14.jpg,11,assistant_visual_initial,False
+dataset/CHEETAH/080.jpg,train,outputs/preprocessing/annotation_overlays/train_14.jpg,12,assistant_visual_initial,False
+dataset/CHEETAH/082.jpg,train,outputs/preprocessing/annotation_overlays/train_14.jpg,13,assistant_visual_initial,False
+dataset/CHEETAH/083.jpg,train,outputs/preprocessing/annotation_overlays/train_14.jpg,14,assistant_visual_initial,False
+dataset/CHEETAH/087.jpg,train,outputs/preprocessing/annotation_overlays/train_14.jpg,15,assistant_visual_initial,False
+dataset/CHEETAH/090.jpg,train,outputs/preprocessing/annotation_overlays/train_14.jpg,16,assistant_visual_initial,False
+dataset/CHEETAH/092.jpg,train,outputs/preprocessing/annotation_overlays/train_15.jpg,1,assistant_visual_initial,False
+dataset/CHEETAH/093.jpg,train,outputs/preprocessing/annotation_overlays/train_15.jpg,2,assistant_visual_initial,False
+dataset/CHEETAH/094.jpg,train,outputs/preprocessing/annotation_overlays/train_15.jpg,3,assistant_visual_initial,False
+dataset/CHEETAH/096.jpg,train,outputs/preprocessing/annotation_overlays/train_15.jpg,4,assistant_visual_initial,False
+dataset/CHEETAH/097.jpg,train,outputs/preprocessing/annotation_overlays/train_15.jpg,5,assistant_visual_initial,False
+dataset/CHEETAH/098.jpg,train,outputs/preprocessing/annotation_overlays/train_15.jpg,6,assistant_visual_initial,False
+dataset/CHEETAH/099.jpg,train,outputs/preprocessing/annotation_overlays/train_15.jpg,7,assistant_visual_initial,False
+dataset/CHEETAH/102.jpg,train,outputs/preprocessing/annotation_overlays/train_15.jpg,8,assistant_visual_initial,False
+dataset/CHEETAH/103.jpg,train,outputs/preprocessing/annotation_overlays/train_15.jpg,9,assistant_visual_initial,False
+dataset/CHEETAH/105.jpg,train,outputs/preprocessing/annotation_overlays/train_15.jpg,10,assistant_visual_initial,False
+dataset/CHEETAH/106.jpg,train,outputs/preprocessing/annotation_overlays/train_15.jpg,11,assistant_visual_initial,False
+dataset/CHEETAH/107.jpg,train,outputs/preprocessing/annotation_overlays/train_15.jpg,12,assistant_visual_initial,False
+dataset/CHEETAH/111.jpg,train,outputs/preprocessing/annotation_overlays/train_15.jpg,13,assistant_visual_initial,False
+dataset/CHEETAH/112.jpg,train,outputs/preprocessing/annotation_overlays/train_15.jpg,14,assistant_visual_initial,False
+dataset/CHEETAH/114.jpg,train,outputs/preprocessing/annotation_overlays/train_15.jpg,15,assistant_visual_initial,False
+dataset/CHEETAH/115.jpg,train,outputs/preprocessing/annotation_overlays/train_15.jpg,16,assistant_visual_initial,False
+dataset/CHEETAH/116.jpg,train,outputs/preprocessing/annotation_overlays/train_16.jpg,1,assistant_visual_initial,False
+dataset/CHEETAH/120.jpg,train,outputs/preprocessing/annotation_overlays/train_16.jpg,2,assistant_visual_initial,False
+dataset/CHEETAH/121.jpg,train,outputs/preprocessing/annotation_overlays/train_16.jpg,3,assistant_visual_initial,False
+dataset/CHEETAH/122.jpg,train,outputs/preprocessing/annotation_overlays/train_16.jpg,4,assistant_visual_initial,False
+dataset/CHEETAH/125.jpg,train,outputs/preprocessing/annotation_overlays/train_16.jpg,5,assistant_visual_initial,False
+dataset/CHEETAH/129.jpg,train,outputs/preprocessing/annotation_overlays/train_16.jpg,6,assistant_visual_initial,False
+dataset/CHEETAH/130.jpg,train,outputs/preprocessing/annotation_overlays/train_16.jpg,7,assistant_visual_initial,False
+dataset/CHEETAH/131.jpg,train,outputs/preprocessing/annotation_overlays/train_16.jpg,8,assistant_visual_initial,False
+dataset/CHEETAH/132.jpg,train,outputs/preprocessing/annotation_overlays/train_16.jpg,9,assistant_visual_initial,False
+dataset/CHEETAH/133.jpg,train,outputs/preprocessing/annotation_overlays/train_16.jpg,10,assistant_visual_initial,False
+dataset/CHEETAH/134.jpg,train,outputs/preprocessing/annotation_overlays/train_16.jpg,11,assistant_visual_initial,False
+dataset/CHEETAH/135.jpg,train,outputs/preprocessing/annotation_overlays/train_16.jpg,12,assistant_visual_initial,False
+dataset/CHEETAH/136.jpg,train,outputs/preprocessing/annotation_overlays/train_16.jpg,13,assistant_visual_initial,False
+dataset/CHEETAH/137.jpg,train,outputs/preprocessing/annotation_overlays/train_16.jpg,14,assistant_visual_initial,False
+dataset/CHEETAH/140.jpg,train,outputs/preprocessing/annotation_overlays/train_16.jpg,15,assistant_visual_initial,False
+dataset/CHEETAH/141.jpg,train,outputs/preprocessing/annotation_overlays/train_16.jpg,16,assistant_visual_initial,False
+dataset/CHEETAH/142.jpg,train,outputs/preprocessing/annotation_overlays/train_17.jpg,1,assistant_visual_initial,False
+dataset/CHEETAH/143.jpg,train,outputs/preprocessing/annotation_overlays/train_17.jpg,2,assistant_visual_initial,False
+dataset/CHEETAH/144.jpg,train,outputs/preprocessing/annotation_overlays/train_17.jpg,3,assistant_visual_initial,False
+dataset/CHEETAH/145.jpg,train,outputs/preprocessing/annotation_overlays/train_17.jpg,4,assistant_visual_initial,False
+dataset/CHEETAH/146.jpg,train,outputs/preprocessing/annotation_overlays/train_17.jpg,5,assistant_visual_initial,False
+dataset/CHEETAH/147.jpg,train,outputs/preprocessing/annotation_overlays/train_17.jpg,6,assistant_visual_initial,False
+dataset/CHEETAH/149.jpg,train,outputs/preprocessing/annotation_overlays/train_17.jpg,7,assistant_visual_initial,False
+dataset/CHEETAH/152.jpg,train,outputs/preprocessing/annotation_overlays/train_17.jpg,8,assistant_visual_initial,False
+dataset/CHEETAH/153.jpg,train,outputs/preprocessing/annotation_overlays/train_17.jpg,9,assistant_visual_initial,False
+dataset/CHEETAH/155.jpg,train,outputs/preprocessing/annotation_overlays/train_17.jpg,10,assistant_visual_initial,False
+dataset/CHEETAH/156.jpg,train,outputs/preprocessing/annotation_overlays/train_17.jpg,11,assistant_visual_initial,False
+dataset/CHEETAH/157.jpg,train,outputs/preprocessing/annotation_overlays/train_17.jpg,12,assistant_visual_initial,False
+dataset/CHEETAH/158.jpg,train,outputs/preprocessing/annotation_overlays/train_17.jpg,13,assistant_visual_initial,False
+dataset/CHEETAH/159.jpg,train,outputs/preprocessing/annotation_overlays/train_17.jpg,14,assistant_visual_initial,False
+dataset/CHEETAH/160.jpg,train,outputs/preprocessing/annotation_overlays/train_17.jpg,15,assistant_visual_initial,False
+dataset/CHEETAH/161.jpg,train,outputs/preprocessing/annotation_overlays/train_17.jpg,16,assistant_visual_initial,False
+dataset/CHEETAH/163.jpg,train,outputs/preprocessing/annotation_overlays/train_18.jpg,1,assistant_visual_initial,False
+dataset/CHEETAH/165.jpg,train,outputs/preprocessing/annotation_overlays/train_18.jpg,2,assistant_visual_initial,False
+dataset/CHEETAH/166.jpg,train,outputs/preprocessing/annotation_overlays/train_18.jpg,3,assistant_visual_initial,False
+dataset/CHEETAH/167.jpg,train,outputs/preprocessing/annotation_overlays/train_18.jpg,4,assistant_visual_initial,False
+dataset/CHEETAH/169.jpg,train,outputs/preprocessing/annotation_overlays/train_18.jpg,5,assistant_visual_initial,False
+dataset/CHEETAH/171.jpg,train,outputs/preprocessing/annotation_overlays/train_18.jpg,6,assistant_visual_initial,False
+dataset/CHEETAH/173.jpg,train,outputs/preprocessing/annotation_overlays/train_18.jpg,7,assistant_visual_initial,False
+dataset/CHEETAH/174.jpg,train,outputs/preprocessing/annotation_overlays/train_18.jpg,8,assistant_visual_initial,False
+dataset/CHEETAH/176.jpg,train,outputs/preprocessing/annotation_overlays/train_18.jpg,9,assistant_visual_initial,False
+dataset/CHEETAH/177.jpg,train,outputs/preprocessing/annotation_overlays/train_18.jpg,10,assistant_visual_initial,False
+dataset/CHEETAH/178.jpg,train,outputs/preprocessing/annotation_overlays/train_18.jpg,11,assistant_visual_initial,False
+dataset/CHEETAH/180.jpg,train,outputs/preprocessing/annotation_overlays/train_18.jpg,12,assistant_visual_initial,False
+dataset/CHEETAH/181.jpg,train,outputs/preprocessing/annotation_overlays/train_18.jpg,13,assistant_visual_initial,False
+dataset/CHEETAH/182.jpg,train,outputs/preprocessing/annotation_overlays/train_18.jpg,14,assistant_visual_initial,False
+dataset/CHEETAH/183.jpg,train,outputs/preprocessing/annotation_overlays/train_18.jpg,15,assistant_visual_initial,False
+dataset/CHEETAH/187.jpg,train,outputs/preprocessing/annotation_overlays/train_18.jpg,16,assistant_visual_initial,False
+dataset/CHEETAH/188.jpg,train,outputs/preprocessing/annotation_overlays/train_19.jpg,1,assistant_visual_initial,False
+dataset/CHEETAH/190.jpg,train,outputs/preprocessing/annotation_overlays/train_19.jpg,2,assistant_visual_initial,False
+dataset/CHEETAH/192.jpg,train,outputs/preprocessing/annotation_overlays/train_19.jpg,3,assistant_visual_initial,False
+dataset/CHEETAH/193.jpg,train,outputs/preprocessing/annotation_overlays/train_19.jpg,4,assistant_visual_initial,False
+dataset/CHEETAH/195.jpg,train,outputs/preprocessing/annotation_overlays/train_19.jpg,5,assistant_visual_initial,False
+dataset/CHEETAH/196.jpg,train,outputs/preprocessing/annotation_overlays/train_19.jpg,6,assistant_visual_initial,False
+dataset/CHEETAH/197.jpg,train,outputs/preprocessing/annotation_overlays/train_19.jpg,7,assistant_visual_initial,False
+dataset/CHEETAH/199.jpg,train,outputs/preprocessing/annotation_overlays/train_19.jpg,8,assistant_visual_initial,False
+dataset/CHEETAH/200.jpg,train,outputs/preprocessing/annotation_overlays/train_19.jpg,9,assistant_visual_initial,False
+dataset/CHEETAH/201.jpg,train,outputs/preprocessing/annotation_overlays/train_19.jpg,10,assistant_visual_initial,False
+dataset/CHEETAH/202.jpg,train,outputs/preprocessing/annotation_overlays/train_19.jpg,11,assistant_visual_initial,False
+dataset/CHEETAH/206.jpg,train,outputs/preprocessing/annotation_overlays/train_19.jpg,12,assistant_visual_initial,False
+dataset/CHEETAH/207.jpg,train,outputs/preprocessing/annotation_overlays/train_19.jpg,13,assistant_visual_initial,False
+dataset/CHEETAH/208.jpg,train,outputs/preprocessing/annotation_overlays/train_19.jpg,14,assistant_visual_initial,False
+dataset/CHEETAH/209.jpg,train,outputs/preprocessing/annotation_overlays/train_19.jpg,15,assistant_visual_initial,False
+dataset/CHEETAH/210.jpg,train,outputs/preprocessing/annotation_overlays/train_19.jpg,16,assistant_visual_initial,False
+dataset/CHEETAH/212.jpg,train,outputs/preprocessing/annotation_overlays/train_20.jpg,1,assistant_visual_initial,False
+dataset/CHEETAH/213.jpg,train,outputs/preprocessing/annotation_overlays/train_20.jpg,2,assistant_visual_initial,False
+dataset/CHEETAH/214.jpg,train,outputs/preprocessing/annotation_overlays/train_20.jpg,3,assistant_visual_initial,False
+dataset/CHEETAH/215.jpg,train,outputs/preprocessing/annotation_overlays/train_20.jpg,4,assistant_visual_initial,False
+dataset/CHEETAH/216.jpg,train,outputs/preprocessing/annotation_overlays/train_20.jpg,5,assistant_visual_initial,False
+dataset/CHEETAH/217.jpg,train,outputs/preprocessing/annotation_overlays/train_20.jpg,6,assistant_visual_initial,False
+dataset/CHEETAH/218.jpg,train,outputs/preprocessing/annotation_overlays/train_20.jpg,7,assistant_visual_initial,False
+dataset/CHEETAH/219.jpg,train,outputs/preprocessing/annotation_overlays/train_20.jpg,8,assistant_visual_initial,False
+dataset/CHEETAH/221.jpg,train,outputs/preprocessing/annotation_overlays/train_20.jpg,9,assistant_visual_initial,False
+dataset/CHEETAH/222.jpg,train,outputs/preprocessing/annotation_overlays/train_20.jpg,10,assistant_visual_initial,False
+dataset/CHEETAH/223.jpg,train,outputs/preprocessing/annotation_overlays/train_20.jpg,11,assistant_visual_initial,False
+dataset/CHEETAH/225.jpg,train,outputs/preprocessing/annotation_overlays/train_20.jpg,12,assistant_visual_initial,False
+dataset/CHEETAH/226.jpg,train,outputs/preprocessing/annotation_overlays/train_20.jpg,13,assistant_visual_initial,False
+dataset/CHEETAH/228.jpg,train,outputs/preprocessing/annotation_overlays/train_20.jpg,14,assistant_visual_initial,False
+dataset/CHEETAH/229.jpg,train,outputs/preprocessing/annotation_overlays/train_20.jpg,15,assistant_visual_initial,False
+dataset/CHEETAH/232.jpg,train,outputs/preprocessing/annotation_overlays/train_20.jpg,16,assistant_visual_initial,False
+dataset/CHEETAH/233.jpg,train,outputs/preprocessing/annotation_overlays/train_21.jpg,1,assistant_visual_initial,False
+dataset/CHEETAH/234.jpg,train,outputs/preprocessing/annotation_overlays/train_21.jpg,2,assistant_visual_initial,False
+dataset/CHEETAH/235.jpg,train,outputs/preprocessing/annotation_overlays/train_21.jpg,3,assistant_visual_initial,False
+dataset/JAGUAR/001.jpg,train,outputs/preprocessing/annotation_overlays/train_21.jpg,4,assistant_visual_initial,False
+dataset/JAGUAR/002.jpg,train,outputs/preprocessing/annotation_overlays/train_21.jpg,5,assistant_visual_initial,False
+dataset/JAGUAR/004.jpg,train,outputs/preprocessing/annotation_overlays/train_21.jpg,6,assistant_visual_initial,False
+dataset/JAGUAR/005.jpg,train,outputs/preprocessing/annotation_overlays/train_21.jpg,7,assistant_visual_initial,False
+dataset/JAGUAR/006.jpg,train,outputs/preprocessing/annotation_overlays/train_21.jpg,8,assistant_visual_initial,False
+dataset/JAGUAR/007.jpg,train,outputs/preprocessing/annotation_overlays/train_21.jpg,9,assistant_visual_initial,False
+dataset/JAGUAR/009.jpg,train,outputs/preprocessing/annotation_overlays/train_21.jpg,10,assistant_visual_initial,False
+dataset/JAGUAR/010.jpg,train,outputs/preprocessing/annotation_overlays/train_21.jpg,11,assistant_visual_initial,False
+dataset/JAGUAR/011.jpg,train,outputs/preprocessing/annotation_overlays/train_21.jpg,12,assistant_visual_initial,False
+dataset/JAGUAR/013.jpg,train,outputs/preprocessing/annotation_overlays/train_21.jpg,13,assistant_visual_initial,False
+dataset/JAGUAR/014.jpg,train,outputs/preprocessing/annotation_overlays/train_21.jpg,14,assistant_visual_initial,False
+dataset/JAGUAR/016.jpg,train,outputs/preprocessing/annotation_overlays/train_21.jpg,15,assistant_visual_initial,False
+dataset/JAGUAR/018.jpg,train,outputs/preprocessing/annotation_overlays/train_21.jpg,16,assistant_visual_initial,False
+dataset/JAGUAR/021.jpg,train,outputs/preprocessing/annotation_overlays/train_22.jpg,1,assistant_visual_initial,False
+dataset/JAGUAR/022.jpg,train,outputs/preprocessing/annotation_overlays/train_22.jpg,2,assistant_visual_initial,False
+dataset/JAGUAR/024.jpg,train,outputs/preprocessing/annotation_overlays/train_22.jpg,3,assistant_visual_initial,False
+dataset/JAGUAR/025.jpg,train,outputs/preprocessing/annotation_overlays/train_22.jpg,4,assistant_visual_initial,False
+dataset/JAGUAR/026.jpg,train,outputs/preprocessing/annotation_overlays/train_22.jpg,5,assistant_visual_initial,False
+dataset/JAGUAR/029.jpg,train,outputs/preprocessing/annotation_overlays/train_22.jpg,6,assistant_visual_initial,False
+dataset/JAGUAR/030.jpg,train,outputs/preprocessing/annotation_overlays/train_22.jpg,7,assistant_visual_initial,False
+dataset/JAGUAR/031.jpg,train,outputs/preprocessing/annotation_overlays/train_22.jpg,8,assistant_visual_initial,False
+dataset/JAGUAR/032.jpg,train,outputs/preprocessing/annotation_overlays/train_22.jpg,9,assistant_visual_initial,False
+dataset/JAGUAR/033.jpg,train,outputs/preprocessing/annotation_overlays/train_22.jpg,10,assistant_visual_initial,False
+dataset/JAGUAR/034.jpg,train,outputs/preprocessing/annotation_overlays/train_22.jpg,11,assistant_visual_initial,False
+dataset/JAGUAR/036.jpg,train,outputs/preprocessing/annotation_overlays/train_22.jpg,12,assistant_visual_initial,False
+dataset/JAGUAR/037.jpg,train,outputs/preprocessing/annotation_overlays/train_22.jpg,13,assistant_visual_initial,False
+dataset/JAGUAR/038.jpg,train,outputs/preprocessing/annotation_overlays/train_22.jpg,14,assistant_visual_initial,False
+dataset/JAGUAR/039.jpg,train,outputs/preprocessing/annotation_overlays/train_22.jpg,15,assistant_visual_initial,False
+dataset/JAGUAR/041.jpg,train,outputs/preprocessing/annotation_overlays/train_22.jpg,16,assistant_visual_initial,False
+dataset/JAGUAR/042.jpg,train,outputs/preprocessing/annotation_overlays/train_23.jpg,1,assistant_visual_initial,False
+dataset/JAGUAR/043.jpg,train,outputs/preprocessing/annotation_overlays/train_23.jpg,2,assistant_visual_initial,False
+dataset/JAGUAR/044.jpg,train,outputs/preprocessing/annotation_overlays/train_23.jpg,3,assistant_visual_initial,False
+dataset/JAGUAR/046.jpg,train,outputs/preprocessing/annotation_overlays/train_23.jpg,4,assistant_visual_initial,False
+dataset/JAGUAR/049.jpg,train,outputs/preprocessing/annotation_overlays/train_23.jpg,5,assistant_visual_initial,False
+dataset/JAGUAR/051.jpg,train,outputs/preprocessing/annotation_overlays/train_23.jpg,6,assistant_visual_initial,False
+dataset/JAGUAR/052.jpg,train,outputs/preprocessing/annotation_overlays/train_23.jpg,7,assistant_visual_initial,False
+dataset/JAGUAR/053.jpg,train,outputs/preprocessing/annotation_overlays/train_23.jpg,8,assistant_visual_initial,False
+dataset/JAGUAR/054.jpg,train,outputs/preprocessing/annotation_overlays/train_23.jpg,9,assistant_visual_initial,False
+dataset/JAGUAR/056.jpg,train,outputs/preprocessing/annotation_overlays/train_23.jpg,10,assistant_visual_initial,False
+dataset/JAGUAR/057.jpg,train,outputs/preprocessing/annotation_overlays/train_23.jpg,11,assistant_visual_initial,False
+dataset/JAGUAR/058.jpg,train,outputs/preprocessing/annotation_overlays/train_23.jpg,12,assistant_visual_initial,False
+dataset/JAGUAR/059.jpg,train,outputs/preprocessing/annotation_overlays/train_23.jpg,13,assistant_visual_initial,False
+dataset/JAGUAR/060.jpg,train,outputs/preprocessing/annotation_overlays/train_23.jpg,14,assistant_visual_initial,False
+dataset/JAGUAR/061.jpg,train,outputs/preprocessing/annotation_overlays/train_23.jpg,15,assistant_visual_initial,False
+dataset/JAGUAR/062.jpg,train,outputs/preprocessing/annotation_overlays/train_23.jpg,16,assistant_visual_initial,False
+dataset/JAGUAR/063.jpg,train,outputs/preprocessing/annotation_overlays/train_24.jpg,1,assistant_visual_initial,False
+dataset/JAGUAR/066.jpg,train,outputs/preprocessing/annotation_overlays/train_24.jpg,2,assistant_visual_initial,False
+dataset/JAGUAR/067.jpg,train,outputs/preprocessing/annotation_overlays/train_24.jpg,3,assistant_visual_initial,False
+dataset/JAGUAR/069.jpg,train,outputs/preprocessing/annotation_overlays/train_24.jpg,4,assistant_visual_initial,False
+dataset/JAGUAR/071.jpg,train,outputs/preprocessing/annotation_overlays/train_24.jpg,5,assistant_visual_initial,False
+dataset/JAGUAR/072.jpg,train,outputs/preprocessing/annotation_overlays/train_24.jpg,6,assistant_visual_initial,False
+dataset/JAGUAR/073.jpg,train,outputs/preprocessing/annotation_overlays/train_24.jpg,7,assistant_visual_initial,False
+dataset/JAGUAR/074.jpg,train,outputs/preprocessing/annotation_overlays/train_24.jpg,8,assistant_visual_initial,False
+dataset/JAGUAR/076.jpg,train,outputs/preprocessing/annotation_overlays/train_24.jpg,9,assistant_visual_initial,False
+dataset/JAGUAR/077.jpg,train,outputs/preprocessing/annotation_overlays/train_24.jpg,10,assistant_visual_initial,False
+dataset/JAGUAR/078.jpg,train,outputs/preprocessing/annotation_overlays/train_24.jpg,11,assistant_visual_initial,False
+dataset/JAGUAR/079.jpg,train,outputs/preprocessing/annotation_overlays/train_24.jpg,12,assistant_visual_initial,False
+dataset/JAGUAR/081.jpg,train,outputs/preprocessing/annotation_overlays/train_24.jpg,13,assistant_visual_initial,False
+dataset/JAGUAR/082.jpg,train,outputs/preprocessing/annotation_overlays/train_24.jpg,14,assistant_visual_initial,False
+dataset/JAGUAR/083.jpg,train,outputs/preprocessing/annotation_overlays/train_24.jpg,15,assistant_visual_initial,False
+dataset/JAGUAR/084.jpg,train,outputs/preprocessing/annotation_overlays/train_24.jpg,16,assistant_visual_initial,False
+dataset/JAGUAR/085.jpg,train,outputs/preprocessing/annotation_overlays/train_25.jpg,1,assistant_visual_initial,False
+dataset/JAGUAR/088.jpg,train,outputs/preprocessing/annotation_overlays/train_25.jpg,2,assistant_visual_initial,False
+dataset/JAGUAR/089.jpg,train,outputs/preprocessing/annotation_overlays/train_25.jpg,3,assistant_visual_initial,False
+dataset/JAGUAR/090.jpg,train,outputs/preprocessing/annotation_overlays/train_25.jpg,4,assistant_visual_initial,False
+dataset/JAGUAR/091.jpg,train,outputs/preprocessing/annotation_overlays/train_25.jpg,5,assistant_visual_initial,False
+dataset/JAGUAR/092.jpg,train,outputs/preprocessing/annotation_overlays/train_25.jpg,6,assistant_visual_initial,False
+dataset/JAGUAR/095.jpg,train,outputs/preprocessing/annotation_overlays/train_25.jpg,7,assistant_visual_initial,False
+dataset/JAGUAR/097.jpg,train,outputs/preprocessing/annotation_overlays/train_25.jpg,8,assistant_visual_initial,False
+dataset/JAGUAR/098.jpg,train,outputs/preprocessing/annotation_overlays/train_25.jpg,9,assistant_visual_initial,False
+dataset/JAGUAR/100.jpg,train,outputs/preprocessing/annotation_overlays/train_25.jpg,10,assistant_visual_initial,False
+dataset/JAGUAR/102.jpg,train,outputs/preprocessing/annotation_overlays/train_25.jpg,11,assistant_visual_initial,False
+dataset/JAGUAR/104.jpg,train,outputs/preprocessing/annotation_overlays/train_25.jpg,12,assistant_visual_initial,False
+dataset/JAGUAR/105.jpg,train,outputs/preprocessing/annotation_overlays/train_25.jpg,13,assistant_visual_initial,False
+dataset/JAGUAR/107.jpg,train,outputs/preprocessing/annotation_overlays/train_25.jpg,14,assistant_visual_initial,False
+dataset/JAGUAR/108.jpg,train,outputs/preprocessing/annotation_overlays/train_25.jpg,15,assistant_visual_initial,False
+dataset/JAGUAR/109.jpg,train,outputs/preprocessing/annotation_overlays/train_25.jpg,16,assistant_visual_initial,False
+dataset/JAGUAR/110.jpg,train,outputs/preprocessing/annotation_overlays/train_26.jpg,1,assistant_visual_initial,False
+dataset/JAGUAR/111.jpg,train,outputs/preprocessing/annotation_overlays/train_26.jpg,2,assistant_visual_initial,False
+dataset/JAGUAR/113.jpg,train,outputs/preprocessing/annotation_overlays/train_26.jpg,3,assistant_visual_initial,False
+dataset/JAGUAR/114.jpg,train,outputs/preprocessing/annotation_overlays/train_26.jpg,4,assistant_visual_initial,False
+dataset/JAGUAR/115.jpg,train,outputs/preprocessing/annotation_overlays/train_26.jpg,5,assistant_visual_initial,False
+dataset/JAGUAR/116.jpg,train,outputs/preprocessing/annotation_overlays/train_26.jpg,6,assistant_visual_initial,False
+dataset/JAGUAR/118.jpg,train,outputs/preprocessing/annotation_overlays/train_26.jpg,7,assistant_visual_initial,False
+dataset/JAGUAR/119.jpg,train,outputs/preprocessing/annotation_overlays/train_26.jpg,8,assistant_visual_initial,False
+dataset/JAGUAR/120.jpg,train,outputs/preprocessing/annotation_overlays/train_26.jpg,9,assistant_visual_initial,False
+dataset/JAGUAR/122.jpg,train,outputs/preprocessing/annotation_overlays/train_26.jpg,10,assistant_visual_initial,False
+dataset/JAGUAR/123.jpg,train,outputs/preprocessing/annotation_overlays/train_26.jpg,11,assistant_visual_initial,False
+dataset/JAGUAR/124.jpg,train,outputs/preprocessing/annotation_overlays/train_26.jpg,12,assistant_visual_initial,False
+dataset/JAGUAR/126.jpg,train,outputs/preprocessing/annotation_overlays/train_26.jpg,13,assistant_visual_initial,False
+dataset/JAGUAR/128.jpg,train,outputs/preprocessing/annotation_overlays/train_26.jpg,14,assistant_visual_initial,False
+dataset/JAGUAR/130.jpg,train,outputs/preprocessing/annotation_overlays/train_26.jpg,15,assistant_visual_initial,False
+dataset/JAGUAR/131.jpg,train,outputs/preprocessing/annotation_overlays/train_26.jpg,16,assistant_visual_initial,False
+dataset/JAGUAR/133.jpg,train,outputs/preprocessing/annotation_overlays/train_27.jpg,1,assistant_visual_initial,False
+dataset/JAGUAR/135.jpg,train,outputs/preprocessing/annotation_overlays/train_27.jpg,2,assistant_visual_initial,False
+dataset/JAGUAR/136.jpg,train,outputs/preprocessing/annotation_overlays/train_27.jpg,3,assistant_visual_initial,False
+dataset/JAGUAR/138.jpg,train,outputs/preprocessing/annotation_overlays/train_27.jpg,4,assistant_visual_initial,False
+dataset/JAGUAR/139.jpg,train,outputs/preprocessing/annotation_overlays/train_27.jpg,5,assistant_visual_initial,False
+dataset/JAGUAR/140.jpg,train,outputs/preprocessing/annotation_overlays/train_27.jpg,6,assistant_visual_initial,False
+dataset/JAGUAR/141.jpg,train,outputs/preprocessing/annotation_overlays/train_27.jpg,7,assistant_visual_initial,False
+dataset/JAGUAR/142.jpg,train,outputs/preprocessing/annotation_overlays/train_27.jpg,8,assistant_visual_initial,False
+dataset/JAGUAR/143.jpg,train,outputs/preprocessing/annotation_overlays/train_27.jpg,9,assistant_visual_initial,False
+dataset/JAGUAR/144.jpg,train,outputs/preprocessing/annotation_overlays/train_27.jpg,10,assistant_visual_initial,False
+dataset/JAGUAR/146.jpg,train,outputs/preprocessing/annotation_overlays/train_27.jpg,11,assistant_visual_initial,False
+dataset/JAGUAR/149.jpg,train,outputs/preprocessing/annotation_overlays/train_27.jpg,12,assistant_visual_initial,False
+dataset/JAGUAR/153.jpg,train,outputs/preprocessing/annotation_overlays/train_27.jpg,13,assistant_visual_initial,False
+dataset/JAGUAR/154.jpg,train,outputs/preprocessing/annotation_overlays/train_27.jpg,14,assistant_visual_initial,False
+dataset/JAGUAR/156.jpg,train,outputs/preprocessing/annotation_overlays/train_27.jpg,15,assistant_visual_initial,False
+dataset/JAGUAR/157.jpg,train,outputs/preprocessing/annotation_overlays/train_27.jpg,16,assistant_visual_initial,False
+dataset/JAGUAR/158.jpg,train,outputs/preprocessing/annotation_overlays/train_28.jpg,1,assistant_visual_initial,False
+dataset/JAGUAR/159.jpg,train,outputs/preprocessing/annotation_overlays/train_28.jpg,2,assistant_visual_initial,False
+dataset/JAGUAR/161.jpg,train,outputs/preprocessing/annotation_overlays/train_28.jpg,3,assistant_visual_initial,False
+dataset/JAGUAR/162.jpg,train,outputs/preprocessing/annotation_overlays/train_28.jpg,4,assistant_visual_initial,False
+dataset/JAGUAR/163.jpg,train,outputs/preprocessing/annotation_overlays/train_28.jpg,5,assistant_visual_initial,False
+dataset/JAGUAR/164.jpg,train,outputs/preprocessing/annotation_overlays/train_28.jpg,6,assistant_visual_initial,False
+dataset/JAGUAR/165.jpg,train,outputs/preprocessing/annotation_overlays/train_28.jpg,7,assistant_visual_initial,False
+dataset/JAGUAR/166.jpg,train,outputs/preprocessing/annotation_overlays/train_28.jpg,8,assistant_visual_initial,False
+dataset/JAGUAR/167.jpg,train,outputs/preprocessing/annotation_overlays/train_28.jpg,9,assistant_visual_initial,False
+dataset/JAGUAR/168.jpg,train,outputs/preprocessing/annotation_overlays/train_28.jpg,10,assistant_visual_initial,False
+dataset/JAGUAR/170.jpg,train,outputs/preprocessing/annotation_overlays/train_28.jpg,11,assistant_visual_initial,False
+dataset/JAGUAR/171.jpg,train,outputs/preprocessing/annotation_overlays/train_28.jpg,12,assistant_visual_initial,False
+dataset/JAGUAR/172.jpg,train,outputs/preprocessing/annotation_overlays/train_28.jpg,13,assistant_visual_initial,False
+dataset/JAGUAR/174.jpg,train,outputs/preprocessing/annotation_overlays/train_28.jpg,14,assistant_visual_initial,False
+dataset/JAGUAR/175.jpg,train,outputs/preprocessing/annotation_overlays/train_28.jpg,15,assistant_visual_initial,False
+dataset/JAGUAR/178.jpg,train,outputs/preprocessing/annotation_overlays/train_28.jpg,16,assistant_visual_initial,False
+dataset/JAGUAR/179.jpg,train,outputs/preprocessing/annotation_overlays/train_29.jpg,1,assistant_visual_initial,False
+dataset/JAGUAR/180.jpg,train,outputs/preprocessing/annotation_overlays/train_29.jpg,2,assistant_visual_initial,False
+dataset/JAGUAR/181.jpg,train,outputs/preprocessing/annotation_overlays/train_29.jpg,3,assistant_visual_initial,False
+dataset/JAGUAR/182.jpg,train,outputs/preprocessing/annotation_overlays/train_29.jpg,4,assistant_visual_initial,False
+dataset/JAGUAR/187.jpg,train,outputs/preprocessing/annotation_overlays/train_29.jpg,5,assistant_visual_initial,False
+dataset/JAGUAR/188.jpg,train,outputs/preprocessing/annotation_overlays/train_29.jpg,6,assistant_visual_initial,False
+dataset/JAGUAR/189.jpg,train,outputs/preprocessing/annotation_overlays/train_29.jpg,7,assistant_visual_initial,False
+dataset/JAGUAR/191.jpg,train,outputs/preprocessing/annotation_overlays/train_29.jpg,8,assistant_visual_initial,False
+dataset/JAGUAR/192.jpg,train,outputs/preprocessing/annotation_overlays/train_29.jpg,9,assistant_visual_initial,False
+dataset/JAGUAR/193.jpg,train,outputs/preprocessing/annotation_overlays/train_29.jpg,10,assistant_visual_initial,False
+dataset/JAGUAR/195.jpg,train,outputs/preprocessing/annotation_overlays/train_29.jpg,11,assistant_visual_initial,False
+dataset/JAGUAR/196.jpg,train,outputs/preprocessing/annotation_overlays/train_29.jpg,12,assistant_visual_initial,False
+dataset/JAGUAR/197.jpg,train,outputs/preprocessing/annotation_overlays/train_29.jpg,13,assistant_visual_initial,False
+dataset/JAGUAR/202.jpg,train,outputs/preprocessing/annotation_overlays/train_29.jpg,14,assistant_visual_initial,False
+dataset/JAGUAR/203.jpg,train,outputs/preprocessing/annotation_overlays/train_29.jpg,15,assistant_visual_initial,False
+dataset/JAGUAR/204.jpg,train,outputs/preprocessing/annotation_overlays/train_29.jpg,16,assistant_visual_initial,False
+dataset/JAGUAR/205.jpg,train,outputs/preprocessing/annotation_overlays/train_30.jpg,1,assistant_visual_initial,False
+dataset/JAGUAR/207.jpg,train,outputs/preprocessing/annotation_overlays/train_30.jpg,2,assistant_visual_initial,False
+dataset/JAGUAR/209.jpg,train,outputs/preprocessing/annotation_overlays/train_30.jpg,3,assistant_visual_initial,False
+dataset/JAGUAR/211.jpg,train,outputs/preprocessing/annotation_overlays/train_30.jpg,4,assistant_visual_initial,False
+dataset/JAGUAR/212.jpg,train,outputs/preprocessing/annotation_overlays/train_30.jpg,5,assistant_visual_initial,False
+dataset/JAGUAR/213.jpg,train,outputs/preprocessing/annotation_overlays/train_30.jpg,6,assistant_visual_initial,False
+dataset/JAGUAR/214.jpg,train,outputs/preprocessing/annotation_overlays/train_30.jpg,7,assistant_visual_initial,False
+dataset/JAGUAR/215.jpg,train,outputs/preprocessing/annotation_overlays/train_30.jpg,8,assistant_visual_initial,False
+dataset/JAGUAR/216.jpg,train,outputs/preprocessing/annotation_overlays/train_30.jpg,9,assistant_visual_initial,False
+dataset/JAGUAR/218.jpg,train,outputs/preprocessing/annotation_overlays/train_30.jpg,10,assistant_visual_initial,False
+dataset/JAGUAR/220.jpg,train,outputs/preprocessing/annotation_overlays/train_30.jpg,11,assistant_visual_initial,False
+dataset/JAGUAR/224.jpg,train,outputs/preprocessing/annotation_overlays/train_30.jpg,12,assistant_visual_initial,False
+dataset/JAGUAR/225.jpg,train,outputs/preprocessing/annotation_overlays/train_30.jpg,13,assistant_visual_initial,False
+dataset/JAGUAR/227.jpg,train,outputs/preprocessing/annotation_overlays/train_30.jpg,14,assistant_visual_initial,False
+dataset/JAGUAR/228.jpg,train,outputs/preprocessing/annotation_overlays/train_30.jpg,15,assistant_visual_initial,False
+dataset/JAGUAR/229.jpg,train,outputs/preprocessing/annotation_overlays/train_30.jpg,16,assistant_visual_initial,False
+dataset/JAGUAR/230.jpg,train,outputs/preprocessing/annotation_overlays/train_31.jpg,1,assistant_visual_initial,False
+dataset/JAGUAR/231.jpg,train,outputs/preprocessing/annotation_overlays/train_31.jpg,2,assistant_visual_initial,False
+dataset/JAGUAR/232.jpg,train,outputs/preprocessing/annotation_overlays/train_31.jpg,3,assistant_visual_initial,False
+dataset/JAGUAR/233.jpg,train,outputs/preprocessing/annotation_overlays/train_31.jpg,4,assistant_visual_initial,False
+dataset/JAGUAR/234.jpg,train,outputs/preprocessing/annotation_overlays/train_31.jpg,5,assistant_visual_initial,False
+dataset/AFRICAN LEOPARD/006.jpg,val,outputs/preprocessing/annotation_overlays/val_01.jpg,1,assistant_visual_initial,False
+dataset/AFRICAN LEOPARD/013.jpg,val,outputs/preprocessing/annotation_overlays/val_01.jpg,2,assistant_visual_initial,False
+dataset/AFRICAN LEOPARD/017.jpg,val,outputs/preprocessing/annotation_overlays/val_01.jpg,3,assistant_visual_initial,False
+dataset/AFRICAN LEOPARD/020.jpg,val,outputs/preprocessing/annotation_overlays/val_01.jpg,4,assistant_visual_initial,False
+dataset/AFRICAN LEOPARD/025.jpg,val,outputs/preprocessing/annotation_overlays/val_01.jpg,5,assistant_visual_initial,False
+dataset/AFRICAN LEOPARD/034.jpg,val,outputs/preprocessing/annotation_overlays/val_01.jpg,6,assistant_visual_initial,False
+dataset/AFRICAN LEOPARD/044.jpg,val,outputs/preprocessing/annotation_overlays/val_01.jpg,7,assistant_visual_initial,False
+dataset/AFRICAN LEOPARD/046.jpg,val,outputs/preprocessing/annotation_overlays/val_01.jpg,8,assistant_visual_initial,False
+dataset/AFRICAN LEOPARD/052.jpg,val,outputs/preprocessing/annotation_overlays/val_01.jpg,9,assistant_visual_initial,False
+dataset/AFRICAN LEOPARD/056.jpg,val,outputs/preprocessing/annotation_overlays/val_01.jpg,10,assistant_visual_initial,False
+dataset/AFRICAN LEOPARD/059.jpg,val,outputs/preprocessing/annotation_overlays/val_01.jpg,11,assistant_visual_initial,False
+dataset/AFRICAN LEOPARD/074.jpg,val,outputs/preprocessing/annotation_overlays/val_01.jpg,12,assistant_visual_initial,False
+dataset/AFRICAN LEOPARD/076.jpg,val,outputs/preprocessing/annotation_overlays/val_01.jpg,13,assistant_visual_initial,False
+dataset/AFRICAN LEOPARD/096.jpg,val,outputs/preprocessing/annotation_overlays/val_01.jpg,14,assistant_visual_initial,False
+dataset/AFRICAN LEOPARD/097.jpg,val,outputs/preprocessing/annotation_overlays/val_01.jpg,15,assistant_visual_initial,False
+dataset/AFRICAN LEOPARD/106.jpg,val,outputs/preprocessing/annotation_overlays/val_01.jpg,16,assistant_visual_initial,False
+dataset/AFRICAN LEOPARD/107.jpg,val,outputs/preprocessing/annotation_overlays/val_02.jpg,1,assistant_visual_initial,False
+dataset/AFRICAN LEOPARD/115.jpg,val,outputs/preprocessing/annotation_overlays/val_02.jpg,2,assistant_visual_initial,False
+dataset/AFRICAN LEOPARD/119.jpg,val,outputs/preprocessing/annotation_overlays/val_02.jpg,3,assistant_visual_initial,False
+dataset/AFRICAN LEOPARD/121.jpg,val,outputs/preprocessing/annotation_overlays/val_02.jpg,4,assistant_visual_initial,False
+dataset/AFRICAN LEOPARD/122.jpg,val,outputs/preprocessing/annotation_overlays/val_02.jpg,5,assistant_visual_initial,False
+dataset/AFRICAN LEOPARD/133.jpg,val,outputs/preprocessing/annotation_overlays/val_02.jpg,6,assistant_visual_initial,False
+dataset/AFRICAN LEOPARD/134.jpg,val,outputs/preprocessing/annotation_overlays/val_02.jpg,7,assistant_visual_initial,False
+dataset/AFRICAN LEOPARD/145.jpg,val,outputs/preprocessing/annotation_overlays/val_02.jpg,8,assistant_visual_initial,False
+dataset/AFRICAN LEOPARD/149.jpg,val,outputs/preprocessing/annotation_overlays/val_02.jpg,9,assistant_visual_initial,False
+dataset/AFRICAN LEOPARD/154.jpg,val,outputs/preprocessing/annotation_overlays/val_02.jpg,10,assistant_visual_initial,False
+dataset/AFRICAN LEOPARD/167.jpg,val,outputs/preprocessing/annotation_overlays/val_02.jpg,11,assistant_visual_initial,False
+dataset/AFRICAN LEOPARD/168.jpg,val,outputs/preprocessing/annotation_overlays/val_02.jpg,12,assistant_visual_initial,False
+dataset/AFRICAN LEOPARD/170.jpg,val,outputs/preprocessing/annotation_overlays/val_02.jpg,13,assistant_visual_initial,False
+dataset/AFRICAN LEOPARD/172.jpg,val,outputs/preprocessing/annotation_overlays/val_02.jpg,14,assistant_visual_initial,False
+dataset/AFRICAN LEOPARD/198.jpg,val,outputs/preprocessing/annotation_overlays/val_02.jpg,15,assistant_visual_initial,False
+dataset/AFRICAN LEOPARD/201.jpg,val,outputs/preprocessing/annotation_overlays/val_02.jpg,16,assistant_visual_initial,False
+dataset/AFRICAN LEOPARD/211.jpg,val,outputs/preprocessing/annotation_overlays/val_03.jpg,1,assistant_visual_initial,False
+dataset/AFRICAN LEOPARD/220.jpg,val,outputs/preprocessing/annotation_overlays/val_03.jpg,2,assistant_visual_initial,False
+dataset/AFRICAN LEOPARD/225.jpg,val,outputs/preprocessing/annotation_overlays/val_03.jpg,3,assistant_visual_initial,False
+dataset/CHEETAH/001.jpg,val,outputs/preprocessing/annotation_overlays/val_03.jpg,4,assistant_visual_initial,False
+dataset/CHEETAH/003.jpg,val,outputs/preprocessing/annotation_overlays/val_03.jpg,5,assistant_visual_initial,False
+dataset/CHEETAH/010.jpg,val,outputs/preprocessing/annotation_overlays/val_03.jpg,6,assistant_visual_initial,False
+dataset/CHEETAH/015.jpg,val,outputs/preprocessing/annotation_overlays/val_03.jpg,7,assistant_visual_initial,False
+dataset/CHEETAH/021.jpg,val,outputs/preprocessing/annotation_overlays/val_03.jpg,8,assistant_visual_initial,False
+dataset/CHEETAH/041.jpg,val,outputs/preprocessing/annotation_overlays/val_03.jpg,9,assistant_visual_initial,False
+dataset/CHEETAH/044.jpg,val,outputs/preprocessing/annotation_overlays/val_03.jpg,10,assistant_visual_initial,False
+dataset/CHEETAH/085.jpg,val,outputs/preprocessing/annotation_overlays/val_03.jpg,11,assistant_visual_initial,False
+dataset/CHEETAH/086.jpg,val,outputs/preprocessing/annotation_overlays/val_03.jpg,12,assistant_visual_initial,False
+dataset/CHEETAH/088.jpg,val,outputs/preprocessing/annotation_overlays/val_03.jpg,13,assistant_visual_initial,False
+dataset/CHEETAH/089.jpg,val,outputs/preprocessing/annotation_overlays/val_03.jpg,14,assistant_visual_initial,False
+dataset/CHEETAH/100.jpg,val,outputs/preprocessing/annotation_overlays/val_03.jpg,15,assistant_visual_initial,False
+dataset/CHEETAH/108.jpg,val,outputs/preprocessing/annotation_overlays/val_03.jpg,16,assistant_visual_initial,False
+dataset/CHEETAH/113.jpg,val,outputs/preprocessing/annotation_overlays/val_04.jpg,1,assistant_visual_initial,False
+dataset/CHEETAH/117.jpg,val,outputs/preprocessing/annotation_overlays/val_04.jpg,2,assistant_visual_initial,False
+dataset/CHEETAH/123.jpg,val,outputs/preprocessing/annotation_overlays/val_04.jpg,3,assistant_visual_initial,False
+dataset/CHEETAH/124.jpg,val,outputs/preprocessing/annotation_overlays/val_04.jpg,4,assistant_visual_initial,False
+dataset/CHEETAH/126.jpg,val,outputs/preprocessing/annotation_overlays/val_04.jpg,5,assistant_visual_initial,False
+dataset/CHEETAH/127.jpg,val,outputs/preprocessing/annotation_overlays/val_04.jpg,6,assistant_visual_initial,False
+dataset/CHEETAH/128.jpg,val,outputs/preprocessing/annotation_overlays/val_04.jpg,7,assistant_visual_initial,False
+dataset/CHEETAH/138.jpg,val,outputs/preprocessing/annotation_overlays/val_04.jpg,8,assistant_visual_initial,False
+dataset/CHEETAH/154.jpg,val,outputs/preprocessing/annotation_overlays/val_04.jpg,9,assistant_visual_initial,False
+dataset/CHEETAH/162.jpg,val,outputs/preprocessing/annotation_overlays/val_04.jpg,10,assistant_visual_initial,False
+dataset/CHEETAH/168.jpg,val,outputs/preprocessing/annotation_overlays/val_04.jpg,11,assistant_visual_initial,False
+dataset/CHEETAH/170.jpg,val,outputs/preprocessing/annotation_overlays/val_04.jpg,12,assistant_visual_initial,False
+dataset/CHEETAH/179.jpg,val,outputs/preprocessing/annotation_overlays/val_04.jpg,13,assistant_visual_initial,False
+dataset/CHEETAH/185.jpg,val,outputs/preprocessing/annotation_overlays/val_04.jpg,14,assistant_visual_initial,False
+dataset/CHEETAH/189.jpg,val,outputs/preprocessing/annotation_overlays/val_04.jpg,15,assistant_visual_initial,False
+dataset/CHEETAH/191.jpg,val,outputs/preprocessing/annotation_overlays/val_04.jpg,16,assistant_visual_initial,False
+dataset/CHEETAH/203.jpg,val,outputs/preprocessing/annotation_overlays/val_05.jpg,1,assistant_visual_initial,False
+dataset/CHEETAH/204.jpg,val,outputs/preprocessing/annotation_overlays/val_05.jpg,2,assistant_visual_initial,False
+dataset/CHEETAH/205.jpg,val,outputs/preprocessing/annotation_overlays/val_05.jpg,3,assistant_visual_initial,False
+dataset/CHEETAH/211.jpg,val,outputs/preprocessing/annotation_overlays/val_05.jpg,4,assistant_visual_initial,False
+dataset/CHEETAH/227.jpg,val,outputs/preprocessing/annotation_overlays/val_05.jpg,5,assistant_visual_initial,False
+dataset/JAGUAR/008.jpg,val,outputs/preprocessing/annotation_overlays/val_05.jpg,6,assistant_visual_initial,False
+dataset/JAGUAR/015.jpg,val,outputs/preprocessing/annotation_overlays/val_05.jpg,7,assistant_visual_initial,False
+dataset/JAGUAR/017.jpg,val,outputs/preprocessing/annotation_overlays/val_05.jpg,8,assistant_visual_initial,False
+dataset/JAGUAR/019.jpg,val,outputs/preprocessing/annotation_overlays/val_05.jpg,9,assistant_visual_initial,False
+dataset/JAGUAR/020.jpg,val,outputs/preprocessing/annotation_overlays/val_05.jpg,10,assistant_visual_initial,False
+dataset/JAGUAR/023.jpg,val,outputs/preprocessing/annotation_overlays/val_05.jpg,11,assistant_visual_initial,False
+dataset/JAGUAR/028.jpg,val,outputs/preprocessing/annotation_overlays/val_05.jpg,12,assistant_visual_initial,False
+dataset/JAGUAR/048.jpg,val,outputs/preprocessing/annotation_overlays/val_05.jpg,13,assistant_visual_initial,False
+dataset/JAGUAR/055.jpg,val,outputs/preprocessing/annotation_overlays/val_05.jpg,14,assistant_visual_initial,False
+dataset/JAGUAR/064.jpg,val,outputs/preprocessing/annotation_overlays/val_05.jpg,15,assistant_visual_initial,False
+dataset/JAGUAR/065.jpg,val,outputs/preprocessing/annotation_overlays/val_05.jpg,16,assistant_visual_initial,False
+dataset/JAGUAR/075.jpg,val,outputs/preprocessing/annotation_overlays/val_06.jpg,1,assistant_visual_initial,False
+dataset/JAGUAR/080.jpg,val,outputs/preprocessing/annotation_overlays/val_06.jpg,2,assistant_visual_initial,False
+dataset/JAGUAR/087.jpg,val,outputs/preprocessing/annotation_overlays/val_06.jpg,3,assistant_visual_initial,False
+dataset/JAGUAR/093.jpg,val,outputs/preprocessing/annotation_overlays/val_06.jpg,4,assistant_visual_initial,False
+dataset/JAGUAR/103.jpg,val,outputs/preprocessing/annotation_overlays/val_06.jpg,5,assistant_visual_initial,False
+dataset/JAGUAR/121.jpg,val,outputs/preprocessing/annotation_overlays/val_06.jpg,6,assistant_visual_initial,False
+dataset/JAGUAR/125.jpg,val,outputs/preprocessing/annotation_overlays/val_06.jpg,7,assistant_visual_initial,False
+dataset/JAGUAR/132.jpg,val,outputs/preprocessing/annotation_overlays/val_06.jpg,8,assistant_visual_initial,False
+dataset/JAGUAR/134.jpg,val,outputs/preprocessing/annotation_overlays/val_06.jpg,9,assistant_visual_initial,False
+dataset/JAGUAR/137.jpg,val,outputs/preprocessing/annotation_overlays/val_06.jpg,10,assistant_visual_initial,False
+dataset/JAGUAR/169.jpg,val,outputs/preprocessing/annotation_overlays/val_06.jpg,11,assistant_visual_initial,False
+dataset/JAGUAR/176.jpg,val,outputs/preprocessing/annotation_overlays/val_06.jpg,12,assistant_visual_initial,False
+dataset/JAGUAR/177.jpg,val,outputs/preprocessing/annotation_overlays/val_06.jpg,13,assistant_visual_initial,False
+dataset/JAGUAR/184.jpg,val,outputs/preprocessing/annotation_overlays/val_06.jpg,14,assistant_visual_initial,False
+dataset/JAGUAR/198.jpg,val,outputs/preprocessing/annotation_overlays/val_06.jpg,15,assistant_visual_initial,False
+dataset/JAGUAR/206.jpg,val,outputs/preprocessing/annotation_overlays/val_06.jpg,16,assistant_visual_initial,False
+dataset/JAGUAR/208.jpg,val,outputs/preprocessing/annotation_overlays/val_07.jpg,1,assistant_visual_initial,False
+dataset/JAGUAR/219.jpg,val,outputs/preprocessing/annotation_overlays/val_07.jpg,2,assistant_visual_initial,False
+dataset/JAGUAR/221.jpg,val,outputs/preprocessing/annotation_overlays/val_07.jpg,3,assistant_visual_initial,False
+dataset/JAGUAR/223.jpg,val,outputs/preprocessing/annotation_overlays/val_07.jpg,4,assistant_visual_initial,False
+dataset/JAGUAR/226.jpg,val,outputs/preprocessing/annotation_overlays/val_07.jpg,5,assistant_visual_initial,False
+dataset/JAGUAR/236.jpg,val,outputs/preprocessing/annotation_overlays/val_07.jpg,6,assistant_visual_initial,False
+dataset/JAGUAR/237.jpg,val,outputs/preprocessing/annotation_overlays/val_07.jpg,7,assistant_visual_initial,False
+dataset/JAGUAR/238.jpg,val,outputs/preprocessing/annotation_overlays/val_07.jpg,8,assistant_visual_initial,False
+dataset/AFRICAN LEOPARD/010.jpg,test,outputs/preprocessing/annotation_overlays/test_01.jpg,1,assistant_visual_initial,False
+dataset/AFRICAN LEOPARD/012.jpg,test,outputs/preprocessing/annotation_overlays/test_01.jpg,2,assistant_visual_initial,False
+dataset/AFRICAN LEOPARD/023.jpg,test,outputs/preprocessing/annotation_overlays/test_01.jpg,3,assistant_visual_initial,False
+dataset/AFRICAN LEOPARD/039.jpg,test,outputs/preprocessing/annotation_overlays/test_01.jpg,4,assistant_visual_initial,False
+dataset/AFRICAN LEOPARD/045.jpg,test,outputs/preprocessing/annotation_overlays/test_01.jpg,5,assistant_visual_initial,False
+dataset/AFRICAN LEOPARD/047.jpg,test,outputs/preprocessing/annotation_overlays/test_01.jpg,6,assistant_visual_initial,False
+dataset/AFRICAN LEOPARD/050.jpg,test,outputs/preprocessing/annotation_overlays/test_01.jpg,7,assistant_visual_initial,False
+dataset/AFRICAN LEOPARD/051.jpg,test,outputs/preprocessing/annotation_overlays/test_01.jpg,8,assistant_visual_initial,False
+dataset/AFRICAN LEOPARD/058.jpg,test,outputs/preprocessing/annotation_overlays/test_01.jpg,9,assistant_visual_initial,False
+dataset/AFRICAN LEOPARD/061.jpg,test,outputs/preprocessing/annotation_overlays/test_01.jpg,10,assistant_visual_initial,False
+dataset/AFRICAN LEOPARD/063.jpg,test,outputs/preprocessing/annotation_overlays/test_01.jpg,11,assistant_visual_initial,False
+dataset/AFRICAN LEOPARD/067.jpg,test,outputs/preprocessing/annotation_overlays/test_01.jpg,12,assistant_visual_initial,False
+dataset/AFRICAN LEOPARD/083.jpg,test,outputs/preprocessing/annotation_overlays/test_01.jpg,13,assistant_visual_initial,False
+dataset/AFRICAN LEOPARD/100.jpg,test,outputs/preprocessing/annotation_overlays/test_01.jpg,14,assistant_visual_initial,False
+dataset/AFRICAN LEOPARD/112.jpg,test,outputs/preprocessing/annotation_overlays/test_01.jpg,15,assistant_visual_initial,False
+dataset/AFRICAN LEOPARD/118.jpg,test,outputs/preprocessing/annotation_overlays/test_01.jpg,16,assistant_visual_initial,False
+dataset/AFRICAN LEOPARD/127.jpg,test,outputs/preprocessing/annotation_overlays/test_02.jpg,1,assistant_visual_initial,False
+dataset/AFRICAN LEOPARD/128.jpg,test,outputs/preprocessing/annotation_overlays/test_02.jpg,2,assistant_visual_initial,False
+dataset/AFRICAN LEOPARD/135.jpg,test,outputs/preprocessing/annotation_overlays/test_02.jpg,3,assistant_visual_initial,False
+dataset/AFRICAN LEOPARD/136.jpg,test,outputs/preprocessing/annotation_overlays/test_02.jpg,4,assistant_visual_initial,False
+dataset/AFRICAN LEOPARD/155.jpg,test,outputs/preprocessing/annotation_overlays/test_02.jpg,5,assistant_visual_initial,False
+dataset/AFRICAN LEOPARD/163.jpg,test,outputs/preprocessing/annotation_overlays/test_02.jpg,6,assistant_visual_initial,False
+dataset/AFRICAN LEOPARD/174.jpg,test,outputs/preprocessing/annotation_overlays/test_02.jpg,7,assistant_visual_initial,False
+dataset/AFRICAN LEOPARD/176.jpg,test,outputs/preprocessing/annotation_overlays/test_02.jpg,8,assistant_visual_initial,False
+dataset/AFRICAN LEOPARD/180.jpg,test,outputs/preprocessing/annotation_overlays/test_02.jpg,9,assistant_visual_initial,False
+dataset/AFRICAN LEOPARD/189.jpg,test,outputs/preprocessing/annotation_overlays/test_02.jpg,10,assistant_visual_initial,False
+dataset/AFRICAN LEOPARD/191.jpg,test,outputs/preprocessing/annotation_overlays/test_02.jpg,11,assistant_visual_initial,False
+dataset/AFRICAN LEOPARD/194.jpg,test,outputs/preprocessing/annotation_overlays/test_02.jpg,12,assistant_visual_initial,False
+dataset/AFRICAN LEOPARD/210.jpg,test,outputs/preprocessing/annotation_overlays/test_02.jpg,13,assistant_visual_initial,False
+dataset/AFRICAN LEOPARD/213.jpg,test,outputs/preprocessing/annotation_overlays/test_02.jpg,14,assistant_visual_initial,False
+dataset/AFRICAN LEOPARD/222.jpg,test,outputs/preprocessing/annotation_overlays/test_02.jpg,15,assistant_visual_initial,False
+dataset/AFRICAN LEOPARD/227.jpg,test,outputs/preprocessing/annotation_overlays/test_02.jpg,16,assistant_visual_initial,False
+dataset/AFRICAN LEOPARD/231.jpg,test,outputs/preprocessing/annotation_overlays/test_03.jpg,1,assistant_visual_initial,False
+dataset/AFRICAN LEOPARD/232.jpg,test,outputs/preprocessing/annotation_overlays/test_03.jpg,2,assistant_visual_initial,False
+dataset/CHEETAH/002.jpg,test,outputs/preprocessing/annotation_overlays/test_03.jpg,3,assistant_visual_initial,False
+dataset/CHEETAH/011.jpg,test,outputs/preprocessing/annotation_overlays/test_03.jpg,4,assistant_visual_initial,False
+dataset/CHEETAH/020.jpg,test,outputs/preprocessing/annotation_overlays/test_03.jpg,5,assistant_visual_initial,False
+dataset/CHEETAH/026.jpg,test,outputs/preprocessing/annotation_overlays/test_03.jpg,6,assistant_visual_initial,False
+dataset/CHEETAH/028.jpg,test,outputs/preprocessing/annotation_overlays/test_03.jpg,7,assistant_visual_initial,False
+dataset/CHEETAH/037.jpg,test,outputs/preprocessing/annotation_overlays/test_03.jpg,8,assistant_visual_initial,False
+dataset/CHEETAH/047.jpg,test,outputs/preprocessing/annotation_overlays/test_03.jpg,9,assistant_visual_initial,False
+dataset/CHEETAH/059.jpg,test,outputs/preprocessing/annotation_overlays/test_03.jpg,10,assistant_visual_initial,False
+dataset/CHEETAH/063.jpg,test,outputs/preprocessing/annotation_overlays/test_03.jpg,11,assistant_visual_initial,False
+dataset/CHEETAH/064.jpg,test,outputs/preprocessing/annotation_overlays/test_03.jpg,12,assistant_visual_initial,False
+dataset/CHEETAH/066.jpg,test,outputs/preprocessing/annotation_overlays/test_03.jpg,13,assistant_visual_initial,False
+dataset/CHEETAH/068.jpg,test,outputs/preprocessing/annotation_overlays/test_03.jpg,14,assistant_visual_initial,False
+dataset/CHEETAH/081.jpg,test,outputs/preprocessing/annotation_overlays/test_03.jpg,15,assistant_visual_initial,False
+dataset/CHEETAH/084.jpg,test,outputs/preprocessing/annotation_overlays/test_03.jpg,16,assistant_visual_initial,False
+dataset/CHEETAH/091.jpg,test,outputs/preprocessing/annotation_overlays/test_04.jpg,1,assistant_visual_initial,False
+dataset/CHEETAH/095.jpg,test,outputs/preprocessing/annotation_overlays/test_04.jpg,2,assistant_visual_initial,False
+dataset/CHEETAH/101.jpg,test,outputs/preprocessing/annotation_overlays/test_04.jpg,3,assistant_visual_initial,False
+dataset/CHEETAH/104.jpg,test,outputs/preprocessing/annotation_overlays/test_04.jpg,4,assistant_visual_initial,False
+dataset/CHEETAH/109.jpg,test,outputs/preprocessing/annotation_overlays/test_04.jpg,5,assistant_visual_initial,False
+dataset/CHEETAH/110.jpg,test,outputs/preprocessing/annotation_overlays/test_04.jpg,6,assistant_visual_initial,False
+dataset/CHEETAH/118.jpg,test,outputs/preprocessing/annotation_overlays/test_04.jpg,7,assistant_visual_initial,False
+dataset/CHEETAH/139.jpg,test,outputs/preprocessing/annotation_overlays/test_04.jpg,8,assistant_visual_initial,False
+dataset/CHEETAH/148.jpg,test,outputs/preprocessing/annotation_overlays/test_04.jpg,9,assistant_visual_initial,False
+dataset/CHEETAH/150.jpg,test,outputs/preprocessing/annotation_overlays/test_04.jpg,10,assistant_visual_initial,False
+dataset/CHEETAH/151.jpg,test,outputs/preprocessing/annotation_overlays/test_04.jpg,11,assistant_visual_initial,False
+dataset/CHEETAH/164.jpg,test,outputs/preprocessing/annotation_overlays/test_04.jpg,12,assistant_visual_initial,False
+dataset/CHEETAH/172.jpg,test,outputs/preprocessing/annotation_overlays/test_04.jpg,13,assistant_visual_initial,False
+dataset/CHEETAH/175.jpg,test,outputs/preprocessing/annotation_overlays/test_04.jpg,14,assistant_visual_initial,False
+dataset/CHEETAH/184.jpg,test,outputs/preprocessing/annotation_overlays/test_04.jpg,15,assistant_visual_initial,False
+dataset/CHEETAH/186.jpg,test,outputs/preprocessing/annotation_overlays/test_04.jpg,16,assistant_visual_initial,False
+dataset/CHEETAH/194.jpg,test,outputs/preprocessing/annotation_overlays/test_05.jpg,1,assistant_visual_initial,False
+dataset/CHEETAH/198.jpg,test,outputs/preprocessing/annotation_overlays/test_05.jpg,2,assistant_visual_initial,False
+dataset/CHEETAH/220.jpg,test,outputs/preprocessing/annotation_overlays/test_05.jpg,3,assistant_visual_initial,False
+dataset/CHEETAH/224.jpg,test,outputs/preprocessing/annotation_overlays/test_05.jpg,4,assistant_visual_initial,False
+dataset/CHEETAH/230.jpg,test,outputs/preprocessing/annotation_overlays/test_05.jpg,5,assistant_visual_initial,False
+dataset/JAGUAR/003.jpg,test,outputs/preprocessing/annotation_overlays/test_05.jpg,6,assistant_visual_initial,False
+dataset/JAGUAR/012.jpg,test,outputs/preprocessing/annotation_overlays/test_05.jpg,7,assistant_visual_initial,False
+dataset/JAGUAR/027.jpg,test,outputs/preprocessing/annotation_overlays/test_05.jpg,8,assistant_visual_initial,False
+dataset/JAGUAR/035.jpg,test,outputs/preprocessing/annotation_overlays/test_05.jpg,9,assistant_visual_initial,False
+dataset/JAGUAR/045.jpg,test,outputs/preprocessing/annotation_overlays/test_05.jpg,10,assistant_visual_initial,False
+dataset/JAGUAR/047.jpg,test,outputs/preprocessing/annotation_overlays/test_05.jpg,11,assistant_visual_initial,False
+dataset/JAGUAR/050.jpg,test,outputs/preprocessing/annotation_overlays/test_05.jpg,12,assistant_visual_initial,False
+dataset/JAGUAR/068.jpg,test,outputs/preprocessing/annotation_overlays/test_05.jpg,13,assistant_visual_initial,False
+dataset/JAGUAR/070.jpg,test,outputs/preprocessing/annotation_overlays/test_05.jpg,14,assistant_visual_initial,False
+dataset/JAGUAR/086.jpg,test,outputs/preprocessing/annotation_overlays/test_05.jpg,15,assistant_visual_initial,False
+dataset/JAGUAR/094.jpg,test,outputs/preprocessing/annotation_overlays/test_05.jpg,16,assistant_visual_initial,False
+dataset/JAGUAR/096.jpg,test,outputs/preprocessing/annotation_overlays/test_06.jpg,1,assistant_visual_initial,False
+dataset/JAGUAR/101.jpg,test,outputs/preprocessing/annotation_overlays/test_06.jpg,2,assistant_visual_initial,False
+dataset/JAGUAR/106.jpg,test,outputs/preprocessing/annotation_overlays/test_06.jpg,3,assistant_visual_initial,False
+dataset/JAGUAR/112.jpg,test,outputs/preprocessing/annotation_overlays/test_06.jpg,4,assistant_visual_initial,False
+dataset/JAGUAR/117.jpg,test,outputs/preprocessing/annotation_overlays/test_06.jpg,5,assistant_visual_initial,False
+dataset/JAGUAR/127.jpg,test,outputs/preprocessing/annotation_overlays/test_06.jpg,6,assistant_visual_initial,False
+dataset/JAGUAR/129.jpg,test,outputs/preprocessing/annotation_overlays/test_06.jpg,7,assistant_visual_initial,False
+dataset/JAGUAR/145.jpg,test,outputs/preprocessing/annotation_overlays/test_06.jpg,8,assistant_visual_initial,False
+dataset/JAGUAR/147.jpg,test,outputs/preprocessing/annotation_overlays/test_06.jpg,9,assistant_visual_initial,False
+dataset/JAGUAR/152.jpg,test,outputs/preprocessing/annotation_overlays/test_06.jpg,10,assistant_visual_initial,False
+dataset/JAGUAR/155.jpg,test,outputs/preprocessing/annotation_overlays/test_06.jpg,11,assistant_visual_initial,False
+dataset/JAGUAR/160.jpg,test,outputs/preprocessing/annotation_overlays/test_06.jpg,12,assistant_visual_initial,False
+dataset/JAGUAR/173.jpg,test,outputs/preprocessing/annotation_overlays/test_06.jpg,13,assistant_visual_initial,False
+dataset/JAGUAR/183.jpg,test,outputs/preprocessing/annotation_overlays/test_06.jpg,14,assistant_visual_initial,False
+dataset/JAGUAR/185.jpg,test,outputs/preprocessing/annotation_overlays/test_06.jpg,15,assistant_visual_initial,False
+dataset/JAGUAR/186.jpg,test,outputs/preprocessing/annotation_overlays/test_06.jpg,16,assistant_visual_initial,False
+dataset/JAGUAR/190.jpg,test,outputs/preprocessing/annotation_overlays/test_07.jpg,1,assistant_visual_initial,False
+dataset/JAGUAR/199.jpg,test,outputs/preprocessing/annotation_overlays/test_07.jpg,2,assistant_visual_initial,False
+dataset/JAGUAR/200.jpg,test,outputs/preprocessing/annotation_overlays/test_07.jpg,3,assistant_visual_initial,False
+dataset/JAGUAR/201.jpg,test,outputs/preprocessing/annotation_overlays/test_07.jpg,4,assistant_visual_initial,False
+dataset/JAGUAR/210.jpg,test,outputs/preprocessing/annotation_overlays/test_07.jpg,5,assistant_visual_initial,False
+dataset/JAGUAR/217.jpg,test,outputs/preprocessing/annotation_overlays/test_07.jpg,6,assistant_visual_initial,False
+dataset/JAGUAR/222.jpg,test,outputs/preprocessing/annotation_overlays/test_07.jpg,7,assistant_visual_initial,False
+dataset/JAGUAR/235.jpg,test,outputs/preprocessing/annotation_overlays/test_07.jpg,8,assistant_visual_initial,False

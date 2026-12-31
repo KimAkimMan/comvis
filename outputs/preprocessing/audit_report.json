@@ -1,0 +1,48 @@
+{
+  "images": 693,
+  "split_images": {
+    "train": 485,
+    "val": 104,
+    "test": 104
+  },
+  "groups": 651,
+  "group_leakage": 0,
+  "source_hash_leakage": 0,
+  "pixel_hash_leakage": 0,
+  "objects": 696,
+  "objects_per_split": {
+    "train": {
+      "leopard": 159,
+      "jaguar": 165,
+      "cheetah": 162
+    },
+    "val": {
+      "leopard": 34,
+      "cheetah": 36,
+      "jaguar": 35
+    },
+    "test": {
+      "leopard": 35,
+      "cheetah": 35,
+      "jaguar": 35
+    }
+  },
+  "missing_pairs": 0,
+  "invalid_boxes": 0,
+  "orphan_files": 0,
+  "ready_for_loading": true,
+  "status": "structural_audit_passed",
+  "dataset_fingerprint": "8bc8f1b3ae66fea6c90223b5a9ed95dccde74a9c8729b69df756fb4fbfbbfd10",
+  "raw_images": 709,
+  "selected_images": 693,
+  "excluded_images": 16,
+  "relabelled_images": 3,
+  "annotations_human_reviewed": false,
+  "limitations": [
+    "Anotasi visual awal oleh asisten, belum diperiksa manusia atau ahli taksonomi.",
+    "Batas kotak dan objek tertutup/bertumpuk masih dapat memerlukan penyempurnaan.",
+    "Label folder dipertahankan selain koreksi eksplisit. Kesalahan kelas lain dapat tersisa.",
+    "Pengelompokan foto terkait bersifat konservatif, tanpa metadata fotografer/sumber asli.",
+    "Resolusi sumber 224 x 224 membatasi detail. Resize 640 tidak menambah informasi."
+  ]
+}

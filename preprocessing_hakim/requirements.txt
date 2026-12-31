@@ -1,0 +1,3 @@
+# Pustaka inti preprocessing. PyTorch/GPU milik runtime Colab tidak diubah.
+Pillow>=10.0
+PyYAML>=6.0

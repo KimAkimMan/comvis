@@ -1,0 +1,12 @@
+{
+  "class_to_id": {
+    "leopard": 0,
+    "jaguar": 1,
+    "cheetah": 2
+  },
+  "id_to_class": {
+    "0": "leopard",
+    "1": "jaguar",
+    "2": "cheetah"
+  }
+}

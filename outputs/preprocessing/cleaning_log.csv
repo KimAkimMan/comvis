@@ -1,0 +1,710 @@
+filepath,action,original_class,final_class,reason,issue_types,duplicate_of,annotation_method,human_reviewed
+dataset/AFRICAN LEOPARD/001.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal. Kemiripan sumber ditinjau dan dikelompokkan secara konservatif sebelum split.,kandidat_sumber_terkait,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/002.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal. Kemiripan sumber ditinjau dan dikelompokkan secara konservatif sebelum split.,kandidat_sumber_terkait,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/003.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/004.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/005.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/006.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/007.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/008.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/009.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/010.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/011.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/012.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/013.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/014.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/015.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/016.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/017.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/018.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/019.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/020.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/021.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/022.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/023.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/024.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/025.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/026.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/027.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/028.jpg,exclude,leopard,,"Hewan tampak sebagai snow leopard, di luar tiga kelas target; label tidak dipaksakan.",label_meragukan,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/029.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/030.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/031.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/032.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/033.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/034.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/035.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/036.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/037.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/038.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/039.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/040.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/041.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/042.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/043.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/044.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/045.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/046.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/047.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/048.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/049.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/050.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/051.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/052.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/053.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/054.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/055.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/056.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/057.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/058.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/059.jpg,keep,leopard,leopard,"Objek target terlihat; label folder dipertahankan pada tinjauan visual awal. Watermark/teks dipertahankan pada salinan kerja; objek tetap terlihat, dengan risiko bias sumber yang dicatat.",watermark_teks,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/060.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/061.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal. Lebih dari satu hewan target terlihat dan setiap hewan diberi kotak tersendiri.,,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/062.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/063.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/064.jpg,exclude,leopard,,"Pola dan bentuk tubuh tampak sebagai clouded leopard, di luar kelas target.",,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/065.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/066.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/067.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/068.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/069.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/070.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/071.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/072.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/073.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/074.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/075.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/076.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/077.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/078.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/079.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/080.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/081.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/082.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/083.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/084.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/085.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/086.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/087.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/088.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/089.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/090.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/091.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/092.jpg,exclude,leopard,,"Hewan tampak sebagai clouded leopard, di luar tiga kelas target.",label_meragukan,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/093.jpg,exclude,leopard,,Gambar berupa ilustrasi/lukisan; dikeluarkan dari dataset foto hewan.,,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/094.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/095.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/096.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal. Kemiripan sumber ditinjau dan dikelompokkan secara konservatif sebelum split.,kandidat_sumber_terkait,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/097.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/098.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/099.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/100.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/101.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/102.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/103.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/104.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/105.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/106.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/107.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/108.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/109.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/110.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/111.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/112.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/113.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/114.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/115.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/116.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/117.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/118.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/119.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/120.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/121.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/122.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/123.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/124.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/125.jpg,exclude,leopard,,Identitas spesies meragukan pada foto ini; dikeluarkan sampai label dapat diverifikasi.,,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/126.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/127.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/128.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/129.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/130.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/131.jpg,exclude,leopard,,"Hewan tampak sebagai snow leopard, di luar tiga kelas target.",label_meragukan,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/132.jpg,relabel,leopard,jaguar,Dikoreksi menjadi jaguar berdasarkan tubuh/kepala serta pola roset bertitik; berkerabat visual dengan JAGUAR/062.jpg. Tetap memerlukan pemeriksaan manusia.,,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/133.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/134.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/135.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/136.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/137.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/138.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/139.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/140.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/141.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/142.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/143.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/144.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/145.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/146.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/147.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/148.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/149.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/150.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/151.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/152.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/153.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/154.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/155.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/156.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/157.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/158.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/159.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/160.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/161.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/162.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/163.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/164.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/165.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/166.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/167.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/168.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/169.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/170.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/171.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/172.jpg,relabel,leopard,cheetah,Kelas objek dikoreksi berdasarkan ciri visual pada gambar; lihat cleaning_log.csv.,label_meragukan,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/173.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/174.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/175.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/176.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/177.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/178.jpg,relabel,leopard,jaguar,Dikoreksi menjadi jaguar berdasarkan tubuh/kepala serta pola roset bertitik; berkerabat visual dengan JAGUAR/062.jpg. Tetap memerlukan pemeriksaan manusia.,,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/179.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/180.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/181.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/182.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/183.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/184.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/185.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/186.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/187.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/188.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/189.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/190.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/191.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/192.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/193.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/194.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/195.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/196.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/197.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/198.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/199.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/200.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/201.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/202.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/203.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/204.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/205.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/206.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/207.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/208.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/209.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/210.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/211.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/212.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/213.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/214.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/215.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal. Kemiripan sumber ditinjau dan dikelompokkan secara konservatif sebelum split.,kandidat_sumber_terkait,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/216.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/217.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/218.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/219.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/220.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal. Kemiripan sumber ditinjau dan dikelompokkan secara konservatif sebelum split.,kandidat_sumber_terkait,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/221.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/222.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/223.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal. Kemiripan sumber ditinjau dan dikelompokkan secara konservatif sebelum split.,kandidat_sumber_terkait,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/224.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/225.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/226.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/227.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/228.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/229.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/230.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/231.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/232.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/233.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/234.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/235.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/236.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/001.jpg,keep,cheetah,cheetah,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/002.jpg,keep,cheetah,cheetah,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/003.jpg,keep,cheetah,cheetah,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/004.jpg,keep,cheetah,cheetah,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/005.jpg,keep,cheetah,cheetah,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/006.jpg,keep,cheetah,cheetah,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/007.jpg,keep,cheetah,cheetah,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/008.jpg,keep,cheetah,cheetah,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/009.jpg,keep,cheetah,cheetah,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/010.jpg,keep,cheetah,cheetah,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/011.jpg,keep,cheetah,cheetah,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/012.jpg,keep,cheetah,cheetah,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/013.jpg,keep,cheetah,cheetah,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/014.jpg,keep,cheetah,cheetah,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/015.jpg,keep,cheetah,cheetah,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/016.jpg,keep,cheetah,cheetah,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/017.jpg,keep,cheetah,cheetah,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/018.jpg,exclude,cheetah,,Label folder cheetah bertentangan dengan pola roset; mata berwarna biru tampak hasil edit. Sumber mirip AFRICAN LEOPARD/132.jpg.,label_meragukan,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/019.jpg,keep,cheetah,cheetah,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/020.jpg,keep,cheetah,cheetah,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/021.jpg,keep,cheetah,cheetah,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/022.jpg,keep,cheetah,cheetah,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/023.jpg,keep,cheetah,cheetah,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/024.jpg,keep,cheetah,cheetah,"Objek target terlihat; label folder dipertahankan pada tinjauan visual awal. Watermark/teks dipertahankan pada salinan kerja; objek tetap terlihat, dengan risiko bias sumber yang dicatat.",watermark_teks,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/025.jpg,keep,cheetah,cheetah,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/026.jpg,keep,cheetah,cheetah,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/027.jpg,keep,cheetah,cheetah,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/028.jpg,keep,cheetah,cheetah,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/029.jpg,keep,cheetah,cheetah,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/030.jpg,keep,cheetah,cheetah,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/031.jpg,keep,cheetah,cheetah,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/032.jpg,keep,cheetah,cheetah,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/033.jpg,keep,cheetah,cheetah,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/034.jpg,keep,cheetah,cheetah,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/035.jpg,keep,cheetah,cheetah,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/036.jpg,keep,cheetah,cheetah,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal. Kemiripan sumber ditinjau dan dikelompokkan secara konservatif sebelum split.,kandidat_sumber_terkait,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/037.jpg,keep,cheetah,cheetah,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/038.jpg,keep,cheetah,cheetah,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/039.jpg,keep,cheetah,cheetah,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/040.jpg,keep,cheetah,cheetah,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/041.jpg,keep,cheetah,cheetah,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/042.jpg,keep,cheetah,cheetah,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/043.jpg,keep,cheetah,cheetah,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/044.jpg,keep,cheetah,cheetah,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal. Kemiripan sumber ditinjau dan dikelompokkan secara konservatif sebelum split.,kandidat_sumber_terkait,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/045.jpg,keep,cheetah,cheetah,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/046.jpg,keep,cheetah,cheetah,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/047.jpg,keep,cheetah,cheetah,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/048.jpg,keep,cheetah,cheetah,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/049.jpg,keep,cheetah,cheetah,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/050.jpg,keep,cheetah,cheetah,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/051.jpg,keep,cheetah,cheetah,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/052.jpg,keep,cheetah,cheetah,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/053.jpg,keep,cheetah,cheetah,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/054.jpg,keep,cheetah,cheetah,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal. Kemiripan sumber ditinjau dan dikelompokkan secara konservatif sebelum split.,kandidat_sumber_terkait,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/055.jpg,keep,cheetah,cheetah,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/056.jpg,keep,cheetah,cheetah,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/057.jpg,keep,cheetah,cheetah,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal. Kemiripan sumber ditinjau dan dikelompokkan secara konservatif sebelum split.,kandidat_sumber_terkait,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/058.jpg,keep,cheetah,cheetah,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/059.jpg,keep,cheetah,cheetah,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/060.jpg,keep,cheetah,cheetah,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/061.jpg,keep,cheetah,cheetah,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/062.jpg,keep,cheetah,cheetah,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/063.jpg,keep,cheetah,cheetah,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/064.jpg,keep,cheetah,cheetah,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/065.jpg,keep,cheetah,cheetah,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/066.jpg,keep,cheetah,cheetah,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/067.jpg,keep,cheetah,cheetah,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal. Kemiripan sumber ditinjau dan dikelompokkan secara konservatif sebelum split.,kandidat_sumber_terkait,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/068.jpg,keep,cheetah,cheetah,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/069.jpg,keep,cheetah,cheetah,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/070.jpg,keep,cheetah,cheetah,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/071.jpg,keep,cheetah,cheetah,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/072.jpg,keep,cheetah,cheetah,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/073.jpg,exclude,cheetah,,Gambar berupa ilustrasi/lukisan; dikeluarkan dari dataset foto hewan.,,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/074.jpg,keep,cheetah,cheetah,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/075.jpg,keep,cheetah,cheetah,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/076.jpg,keep,cheetah,cheetah,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/077.jpg,keep,cheetah,cheetah,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/078.jpg,keep,cheetah,cheetah,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/079.jpg,keep,cheetah,cheetah,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/080.jpg,keep,cheetah,cheetah,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/081.jpg,keep,cheetah,cheetah,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/082.jpg,keep,cheetah,cheetah,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/083.jpg,keep,cheetah,cheetah,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/084.jpg,keep,cheetah,cheetah,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/085.jpg,keep,cheetah,cheetah,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/086.jpg,keep,cheetah,cheetah,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/087.jpg,keep,cheetah,cheetah,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,multi_objek,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/088.jpg,keep,cheetah,cheetah,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/089.jpg,keep,cheetah,cheetah,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/090.jpg,keep,cheetah,cheetah,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/091.jpg,keep,cheetah,cheetah,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/092.jpg,keep,cheetah,cheetah,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/093.jpg,keep,cheetah,cheetah,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/094.jpg,keep,cheetah,cheetah,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/095.jpg,keep,cheetah,cheetah,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/096.jpg,keep,cheetah,cheetah,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/097.jpg,keep,cheetah,cheetah,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/098.jpg,keep,cheetah,cheetah,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/099.jpg,keep,cheetah,cheetah,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/100.jpg,keep,cheetah,cheetah,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/101.jpg,keep,cheetah,cheetah,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/102.jpg,keep,cheetah,cheetah,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/103.jpg,keep,cheetah,cheetah,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/104.jpg,keep,cheetah,cheetah,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/105.jpg,keep,cheetah,cheetah,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/106.jpg,keep,cheetah,cheetah,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/107.jpg,keep,cheetah,cheetah,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/108.jpg,keep,cheetah,cheetah,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/109.jpg,keep,cheetah,cheetah,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/110.jpg,keep,cheetah,cheetah,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal. Kemiripan sumber ditinjau dan dikelompokkan secara konservatif sebelum split.,kandidat_sumber_terkait,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/111.jpg,keep,cheetah,cheetah,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal. Kemiripan sumber ditinjau dan dikelompokkan secara konservatif sebelum split.,kandidat_sumber_terkait,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/112.jpg,keep,cheetah,cheetah,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/113.jpg,keep,cheetah,cheetah,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/114.jpg,keep,cheetah,cheetah,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/115.jpg,keep,cheetah,cheetah,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/116.jpg,keep,cheetah,cheetah,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/117.jpg,keep,cheetah,cheetah,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/118.jpg,keep,cheetah,cheetah,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/119.jpg,exclude,cheetah,,Pola roset tidak sesuai cheetah; kelas leopard/jaguar belum dapat dipastikan dari foto ini.,label_meragukan,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/120.jpg,keep,cheetah,cheetah,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/121.jpg,keep,cheetah,cheetah,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/122.jpg,keep,cheetah,cheetah,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/123.jpg,keep,cheetah,cheetah,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/124.jpg,keep,cheetah,cheetah,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/125.jpg,keep,cheetah,cheetah,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/126.jpg,keep,cheetah,cheetah,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/127.jpg,keep,cheetah,cheetah,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/128.jpg,keep,cheetah,cheetah,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/129.jpg,keep,cheetah,cheetah,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/130.jpg,keep,cheetah,cheetah,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/131.jpg,keep,cheetah,cheetah,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/132.jpg,keep,cheetah,cheetah,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/133.jpg,keep,cheetah,cheetah,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/134.jpg,keep,cheetah,cheetah,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/135.jpg,keep,cheetah,cheetah,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/136.jpg,keep,cheetah,cheetah,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/137.jpg,keep,cheetah,cheetah,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/138.jpg,keep,cheetah,cheetah,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal. Lebih dari satu hewan target terlihat dan setiap hewan diberi kotak tersendiri.,,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/139.jpg,keep,cheetah,cheetah,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/140.jpg,keep,cheetah,cheetah,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/141.jpg,keep,cheetah,cheetah,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/142.jpg,keep,cheetah,cheetah,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/143.jpg,keep,cheetah,cheetah,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/144.jpg,keep,cheetah,cheetah,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/145.jpg,keep,cheetah,cheetah,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/146.jpg,keep,cheetah,cheetah,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/147.jpg,keep,cheetah,cheetah,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/148.jpg,keep,cheetah,cheetah,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/149.jpg,keep,cheetah,cheetah,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/150.jpg,keep,cheetah,cheetah,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/151.jpg,keep,cheetah,cheetah,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,multi_objek,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/152.jpg,keep,cheetah,cheetah,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/153.jpg,keep,cheetah,cheetah,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/154.jpg,keep,cheetah,cheetah,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/155.jpg,keep,cheetah,cheetah,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal. Kemiripan sumber ditinjau dan dikelompokkan secara konservatif sebelum split.,kandidat_sumber_terkait,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/156.jpg,keep,cheetah,cheetah,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/157.jpg,keep,cheetah,cheetah,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/158.jpg,keep,cheetah,cheetah,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/159.jpg,keep,cheetah,cheetah,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/160.jpg,keep,cheetah,cheetah,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/161.jpg,keep,cheetah,cheetah,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/162.jpg,keep,cheetah,cheetah,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/163.jpg,keep,cheetah,cheetah,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/164.jpg,keep,cheetah,cheetah,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal. Kemiripan sumber ditinjau dan dikelompokkan secara konservatif sebelum split.,kandidat_sumber_terkait,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/165.jpg,keep,cheetah,cheetah,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/166.jpg,keep,cheetah,cheetah,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/167.jpg,keep,cheetah,cheetah,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/168.jpg,keep,cheetah,cheetah,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal. Kemiripan sumber ditinjau dan dikelompokkan secara konservatif sebelum split.,kandidat_sumber_terkait,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/169.jpg,keep,cheetah,cheetah,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/170.jpg,keep,cheetah,cheetah,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/171.jpg,keep,cheetah,cheetah,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/172.jpg,keep,cheetah,cheetah,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/173.jpg,keep,cheetah,cheetah,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/174.jpg,keep,cheetah,cheetah,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/175.jpg,keep,cheetah,cheetah,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/176.jpg,keep,cheetah,cheetah,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/177.jpg,keep,cheetah,cheetah,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/178.jpg,keep,cheetah,cheetah,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/179.jpg,keep,cheetah,cheetah,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/180.jpg,keep,cheetah,cheetah,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/181.jpg,keep,cheetah,cheetah,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/182.jpg,keep,cheetah,cheetah,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/183.jpg,keep,cheetah,cheetah,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/184.jpg,keep,cheetah,cheetah,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/185.jpg,keep,cheetah,cheetah,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/186.jpg,keep,cheetah,cheetah,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/187.jpg,keep,cheetah,cheetah,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/188.jpg,keep,cheetah,cheetah,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/189.jpg,keep,cheetah,cheetah,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/190.jpg,keep,cheetah,cheetah,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/191.jpg,keep,cheetah,cheetah,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/192.jpg,keep,cheetah,cheetah,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/193.jpg,keep,cheetah,cheetah,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/194.jpg,keep,cheetah,cheetah,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/195.jpg,keep,cheetah,cheetah,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/196.jpg,keep,cheetah,cheetah,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/197.jpg,keep,cheetah,cheetah,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/198.jpg,keep,cheetah,cheetah,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/199.jpg,keep,cheetah,cheetah,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/200.jpg,keep,cheetah,cheetah,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/201.jpg,keep,cheetah,cheetah,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/202.jpg,keep,cheetah,cheetah,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/203.jpg,keep,cheetah,cheetah,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/204.jpg,keep,cheetah,cheetah,"Objek target terlihat; label folder dipertahankan pada tinjauan visual awal. Watermark/teks dipertahankan pada salinan kerja; objek tetap terlihat, dengan risiko bias sumber yang dicatat.",watermark_teks,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/205.jpg,keep,cheetah,cheetah,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/206.jpg,keep,cheetah,cheetah,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/207.jpg,keep,cheetah,cheetah,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/208.jpg,keep,cheetah,cheetah,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/209.jpg,keep,cheetah,cheetah,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/210.jpg,keep,cheetah,cheetah,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/211.jpg,keep,cheetah,cheetah,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/212.jpg,keep,cheetah,cheetah,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/213.jpg,keep,cheetah,cheetah,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/214.jpg,keep,cheetah,cheetah,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/215.jpg,keep,cheetah,cheetah,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/216.jpg,keep,cheetah,cheetah,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/217.jpg,keep,cheetah,cheetah,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/218.jpg,keep,cheetah,cheetah,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/219.jpg,keep,cheetah,cheetah,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/220.jpg,keep,cheetah,cheetah,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/221.jpg,keep,cheetah,cheetah,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/222.jpg,keep,cheetah,cheetah,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/223.jpg,keep,cheetah,cheetah,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/224.jpg,keep,cheetah,cheetah,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/225.jpg,keep,cheetah,cheetah,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/226.jpg,keep,cheetah,cheetah,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/227.jpg,keep,cheetah,cheetah,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/228.jpg,keep,cheetah,cheetah,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/229.jpg,keep,cheetah,cheetah,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/230.jpg,keep,cheetah,cheetah,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/231.jpg,exclude,cheetah,,Detail sangat buram pada resolusi sumber sehingga batas tubuh tidak cukup pasti untuk anotasi deteksi.,detail_visual_rendah,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/232.jpg,keep,cheetah,cheetah,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/233.jpg,keep,cheetah,cheetah,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/234.jpg,keep,cheetah,cheetah,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/CHEETAH/235.jpg,keep,cheetah,cheetah,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/001.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal. Lebih dari satu hewan target terlihat dan setiap hewan diberi kotak tersendiri.,,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/002.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/003.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/004.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/005.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/006.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/007.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/008.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/009.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/010.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/011.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/012.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/013.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/014.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/015.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/016.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/017.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/018.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/019.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/020.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/021.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/022.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/023.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/024.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/025.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/026.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/027.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/028.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/029.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/030.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/031.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/032.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/033.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/034.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/035.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/036.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/037.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/038.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/039.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/040.jpg,exclude,jaguar,,Lingkaran merah buatan berada pada tubuh hewan dan menjadi artefak anotasi pada foto.,anotasi_buatan,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/041.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/042.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/043.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/044.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/045.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/046.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/047.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/048.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/049.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/050.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/051.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/052.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal. Kemiripan sumber ditinjau dan dikelompokkan secara konservatif sebelum split.,kandidat_sumber_terkait,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/053.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/054.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/055.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/056.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/057.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/058.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/059.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/060.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/061.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/062.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/063.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/064.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/065.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/066.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/067.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/068.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/069.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/070.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/071.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/072.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/073.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/074.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/075.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/076.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/077.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/078.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/079.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/080.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/081.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/082.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/083.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/084.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/085.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/086.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/087.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/088.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/089.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/090.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/091.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal. Kemiripan sumber ditinjau dan dikelompokkan secara konservatif sebelum split.,kandidat_sumber_terkait,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/092.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/093.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/094.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/095.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/096.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/097.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/098.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/099.jpg,exclude,jaguar,,Potret sangat terpotong dengan identitas spesies meragukan; label target belum dapat dipastikan.,,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/100.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/101.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/102.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/103.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/104.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/105.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal. Kemiripan sumber ditinjau dan dikelompokkan secara konservatif sebelum split.,kandidat_sumber_terkait,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/106.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/107.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/108.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/109.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/110.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/111.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal. Kemiripan sumber ditinjau dan dikelompokkan secara konservatif sebelum split.,kandidat_sumber_terkait,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/112.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/113.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/114.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/115.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/116.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/117.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal. Kemiripan sumber ditinjau dan dikelompokkan secara konservatif sebelum split.,kandidat_sumber_terkait,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/118.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/119.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/120.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/121.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal. Foto berlatar cutout tetap dipakai sebagai variasi tampilan; versi terkait dikelompokkan untuk split dan bias latar dicatat. Kemiripan sumber ditinjau dan dikelompokkan secara konservatif sebelum split.,kandidat_sumber_terkait|latar_cutout,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/122.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/123.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/124.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/125.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/126.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/127.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/128.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/129.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/130.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal. Kemiripan sumber ditinjau dan dikelompokkan secara konservatif sebelum split.,kandidat_sumber_terkait,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/131.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal. Kemiripan sumber ditinjau dan dikelompokkan secara konservatif sebelum split.,kandidat_sumber_terkait,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/132.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/133.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/134.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/135.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/136.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/137.jpg,keep,jaguar,jaguar,"Objek target terlihat; label folder dipertahankan pada tinjauan visual awal. Watermark/teks dipertahankan pada salinan kerja; objek tetap terlihat, dengan risiko bias sumber yang dicatat.",watermark_teks,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/138.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/139.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/140.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/141.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/142.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/143.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/144.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/145.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/146.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/147.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/148.jpg,exclude,jaguar,,"Hewan tampak sebagai snow leopard, di luar tiga kelas target.",label_meragukan,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/149.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/150.jpg,exclude,jaguar,,Olahan visual ekstrem pada pola/warna dan mata; identitas kelas serta realisme foto meragukan.,kandidat_sumber_terkait,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/151.jpg,exclude,jaguar,,Versi cermin olahan visual ekstrem JAGUAR/150.jpg; dikeluarkan dengan alasan yang sama.,kandidat_sumber_terkait,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/152.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/153.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/154.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/155.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/156.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/157.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/158.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/159.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/160.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/161.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/162.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/163.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/164.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/165.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/166.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/167.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/168.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/169.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/170.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/171.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/172.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/173.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/174.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/175.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/176.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal. Foto berlatar cutout tetap dipakai sebagai variasi tampilan; versi terkait dikelompokkan untuk split dan bias latar dicatat. Kemiripan sumber ditinjau dan dikelompokkan secara konservatif sebelum split.,kandidat_sumber_terkait|latar_cutout,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/177.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/178.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/179.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/180.jpg,keep,jaguar,jaguar,"Objek target terlihat; label folder dipertahankan pada tinjauan visual awal. Watermark/teks dipertahankan pada salinan kerja; objek tetap terlihat, dengan risiko bias sumber yang dicatat.",watermark_teks,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/181.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/182.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/183.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/184.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal. Foto berlatar cutout tetap dipakai sebagai variasi tampilan; versi terkait dikelompokkan untuk split dan bias latar dicatat. Kemiripan sumber ditinjau dan dikelompokkan secara konservatif sebelum split.,kandidat_sumber_terkait|latar_cutout,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/185.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal. Kemiripan sumber ditinjau dan dikelompokkan secara konservatif sebelum split.,kandidat_sumber_terkait,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/186.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/187.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/188.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/189.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/190.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/191.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/192.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/193.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/194.jpg,exclude,jaguar,,Identitas kelas meragukan; bulu abu-abu tebal dan pola tubuh tampak berbeda dari jaguar.,,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/195.jpg,keep,jaguar,jaguar,"Objek target terlihat; label folder dipertahankan pada tinjauan visual awal. Watermark/teks dipertahankan pada salinan kerja; objek tetap terlihat, dengan risiko bias sumber yang dicatat.",watermark_teks,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/196.jpg,keep,jaguar,jaguar,"Objek target terlihat; label folder dipertahankan pada tinjauan visual awal. Watermark/teks dipertahankan pada salinan kerja; objek tetap terlihat, dengan risiko bias sumber yang dicatat.",watermark_teks,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/197.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/198.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/199.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/200.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/201.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/202.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/203.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/204.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/205.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/206.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/207.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/208.jpg,keep,jaguar,jaguar,"Objek target terlihat; label folder dipertahankan pada tinjauan visual awal. Watermark/teks dipertahankan pada salinan kerja; objek tetap terlihat, dengan risiko bias sumber yang dicatat. Foto berlatar cutout tetap dipakai sebagai variasi tampilan; versi terkait dikelompokkan untuk split dan bias latar dicatat. Kemiripan sumber ditinjau dan dikelompokkan secara konservatif sebelum split.",kandidat_sumber_terkait|latar_cutout|watermark_teks,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/209.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/210.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/211.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/212.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/213.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/214.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/215.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/216.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/217.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/218.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/219.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/220.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/221.jpg,keep,jaguar,jaguar,"Objek target terlihat; label folder dipertahankan pada tinjauan visual awal. Watermark/teks dipertahankan pada salinan kerja; objek tetap terlihat, dengan risiko bias sumber yang dicatat. Foto berlatar cutout tetap dipakai sebagai variasi tampilan; versi terkait dikelompokkan untuk split dan bias latar dicatat. Kemiripan sumber ditinjau dan dikelompokkan secara konservatif sebelum split.",kandidat_sumber_terkait|latar_cutout|watermark_teks,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/222.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/223.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/224.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/225.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/226.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/227.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/228.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/229.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/230.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/231.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/232.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/233.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/234.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/235.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/236.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/237.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/238.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False

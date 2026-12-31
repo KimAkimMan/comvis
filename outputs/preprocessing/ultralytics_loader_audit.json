@@ -1,0 +1,58 @@
+{
+  "status": "passed",
+  "training_executed": false,
+  "gpu_required": false,
+  "loader_checks": {
+    "train": {
+      "images": 485,
+      "augment": true,
+      "shape": [
+        3,
+        640,
+        640
+      ],
+      "dtype": "torch.uint8",
+      "normalized_min": 0.0,
+      "normalized_max": 1.0,
+      "repeat_equal": null
+    },
+    "val": {
+      "images": 104,
+      "augment": false,
+      "shape": [
+        3,
+        640,
+        640
+      ],
+      "dtype": "torch.uint8",
+      "normalized_min": 0.0,
+      "normalized_max": 1.0,
+      "repeat_equal": true
+    },
+    "test": {
+      "images": 104,
+      "augment": false,
+      "shape": [
+        3,
+        640,
+        640
+      ],
+      "dtype": "torch.uint8",
+      "normalized_min": 0.0,
+      "normalized_max": 1.0,
+      "repeat_equal": true
+    }
+  },
+  "previews": [
+    "outputs/preprocessing/figures/augmentasi_train_ultralytics.jpg"
+  ],
+  "environment": {
+    "python": "3.12.16",
+    "Pillow": "13.0.0",
+    "PyYAML": "6.0.5",
+    "ultralytics": "8.4.268",
+    "torch": "2.16.0+cpu",
+    "numpy": "2.5.5",
+    "ipykernel": "7.4.0"
+  }
+}

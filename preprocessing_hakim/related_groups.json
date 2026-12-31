@@ -1,0 +1,195 @@
+{
+  "schema_version": 1,
+  "method": "conservative_visual_relatedness",
+  "reason": "Pasangan tampak berkaitan pada tinjauan visual. Dikelompokkan secara konservatif untuk mencegah kebocoran; asal fotografer tidak diketahui.",
+  "groups": [
+    [
+      "dataset/AFRICAN LEOPARD/043.jpg",
+      "dataset/AFRICAN LEOPARD/158.jpg"
+    ],
+    [
+      "dataset/AFRICAN LEOPARD/132.jpg",
+      "dataset/CHEETAH/018.jpg"
+    ],
+    [
+      "dataset/AFRICAN LEOPARD/037.jpg",
+      "dataset/JAGUAR/150.jpg",
+      "dataset/JAGUAR/151.jpg"
+    ],
+    [
+      "dataset/AFRICAN LEOPARD/031.jpg",
+      "dataset/AFRICAN LEOPARD/166.jpg"
+    ],
+    [
+      "dataset/AFRICAN LEOPARD/031.jpg",
+      "dataset/AFRICAN LEOPARD/185.jpg"
+    ],
+    [
+      "dataset/AFRICAN LEOPARD/098.jpg",
+      "dataset/AFRICAN LEOPARD/192.jpg"
+    ],
+    [
+      "dataset/AFRICAN LEOPARD/132.jpg",
+      "dataset/AFRICAN LEOPARD/178.jpg"
+    ],
+    [
+      "dataset/AFRICAN LEOPARD/109.jpg",
+      "dataset/AFRICAN LEOPARD/184.jpg"
+    ],
+    [
+      "dataset/AFRICAN LEOPARD/222.jpg",
+      "dataset/AFRICAN LEOPARD/231.jpg"
+    ],
+    [
+      "dataset/AFRICAN LEOPARD/174.jpg",
+      "dataset/AFRICAN LEOPARD/232.jpg"
+    ],
+    [
+      "dataset/AFRICAN LEOPARD/086.jpg",
+      "dataset/AFRICAN LEOPARD/234.jpg"
+    ],
+    [
+      "dataset/AFRICAN LEOPARD/145.jpg",
+      "dataset/AFRICAN LEOPARD/225.jpg"
+    ],
+    [
+      "dataset/JAGUAR/042.jpg",
+      "dataset/JAGUAR/046.jpg"
+    ],
+    [
+      "dataset/JAGUAR/057.jpg",
+      "dataset/JAGUAR/122.jpg"
+    ],
+    [
+      "dataset/JAGUAR/007.jpg",
+      "dataset/JAGUAR/124.jpg"
+    ],
+    [
+      "dataset/JAGUAR/076.jpg",
+      "dataset/JAGUAR/158.jpg"
+    ],
+    [
+      "dataset/JAGUAR/101.jpg",
+      "dataset/JAGUAR/186.jpg"
+    ],
+    [
+      "dataset/JAGUAR/007.jpg",
+      "dataset/JAGUAR/211.jpg"
+    ],
+    [
+      "dataset/CHEETAH/023.jpg",
+      "dataset/CHEETAH/033.jpg"
+    ],
+    [
+      "dataset/CHEETAH/014.jpg",
+      "dataset/CHEETAH/039.jpg"
+    ],
+    [
+      "dataset/CHEETAH/066.jpg",
+      "dataset/CHEETAH/068.jpg"
+    ],
+    [
+      "dataset/CHEETAH/017.jpg",
+      "dataset/CHEETAH/070.jpg"
+    ],
+    [
+      "dataset/CHEETAH/046.jpg",
+      "dataset/CHEETAH/077.jpg"
+    ],
+    [
+      "dataset/CHEETAH/086.jpg",
+      "dataset/CHEETAH/108.jpg"
+    ],
+    [
+      "dataset/CHEETAH/110.jpg",
+      "dataset/CHEETAH/164.jpg"
+    ],
+    [
+      "dataset/CHEETAH/014.jpg",
+      "dataset/CHEETAH/169.jpg"
+    ],
+    [
+      "dataset/CHEETAH/027.jpg",
+      "dataset/CHEETAH/166.jpg"
+    ],
+    [
+      "dataset/CHEETAH/066.jpg",
+      "dataset/CHEETAH/220.jpg"
+    ],
+    [
+      "dataset/CHEETAH/014.jpg",
+      "dataset/CHEETAH/223.jpg"
+    ],
+    [
+      "dataset/AFRICAN LEOPARD/132.jpg",
+      "dataset/JAGUAR/062.jpg"
+    ]
+  ],
+  "eda_groups": [
+    [
+      "dataset/AFRICAN LEOPARD/096.jpg",
+      "dataset/AFRICAN LEOPARD/220.jpg"
+    ],
+    [
+      "dataset/CHEETAH/036.jpg",
+      "dataset/CHEETAH/155.jpg"
+    ],
+    [
+      "dataset/CHEETAH/044.jpg",
+      "dataset/CHEETAH/168.jpg"
+    ],
+    [
+      "dataset/CHEETAH/054.jpg",
+      "dataset/CHEETAH/067.jpg"
+    ],
+    [
+      "dataset/CHEETAH/057.jpg",
+      "dataset/CHEETAH/111.jpg"
+    ],
+    [
+      "dataset/CHEETAH/110.jpg",
+      "dataset/CHEETAH/164.jpg"
+    ],
+    [
+      "dataset/JAGUAR/052.jpg",
+      "dataset/JAGUAR/091.jpg"
+    ],
+    [
+      "dataset/JAGUAR/105.jpg",
+      "dataset/JAGUAR/111.jpg"
+    ],
+    [
+      "dataset/JAGUAR/117.jpg",
+      "dataset/JAGUAR/185.jpg"
+    ],
+    [
+      "dataset/JAGUAR/121.jpg",
+      "dataset/JAGUAR/184.jpg"
+    ],
+    [
+      "dataset/JAGUAR/130.jpg",
+      "dataset/JAGUAR/131.jpg"
+    ],
+    [
+      "dataset/JAGUAR/150.jpg",
+      "dataset/JAGUAR/151.jpg"
+    ],
+    [
+      "dataset/JAGUAR/176.jpg",
+      "dataset/JAGUAR/221.jpg"
+    ],
+    [
+      "dataset/AFRICAN LEOPARD/001.jpg",
+      "dataset/AFRICAN LEOPARD/215.jpg"
+    ],
+    [
+      "dataset/AFRICAN LEOPARD/002.jpg",
+      "dataset/AFRICAN LEOPARD/223.jpg"
+    ],
+    [
+      "dataset/JAGUAR/176.jpg",
+      "dataset/JAGUAR/208.jpg"
+    ]
+  ],
+  "eda_review_note": "Semua 16 pasangan EDA telah ditampilkan dan ditinjau asisten. Disatukan secara konservatif; tidak diklaim berasal dari fotografer terverifikasi."
+}
