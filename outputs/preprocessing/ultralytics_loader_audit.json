@@ -47,12 +47,12 @@
     "outputs/preprocessing/figures/augmentasi_train_ultralytics.jpg"
   ],
   "environment": {
-    "python": "3.12.16",
+    "python": "3.11.9",
     "Pillow": "13.0.0",
     "PyYAML": "6.0.5",
     "ultralytics": "8.4.268",
-    "torch": "2.16.0+cpu",
-    "numpy": "2.5.5",
+    "torch": "2.14.1+cu126",
+    "numpy": "2.4.6",
     "ipykernel": "7.4.0"
   }
 }

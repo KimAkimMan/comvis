@@ -492,9 +492,9 @@ def preprocessing_config(records: list[dict], settings: Settings, inputs: dict) 
     object_counts = {s: dict(Counter(CLASS_NAMES[o["class_id"]] for r in records if r["split"] == s for o in r["objects"])) for s in SPLITS}
     train_args = {
         "imgsz": settings.imgsz, "seed": settings.seed, "deterministic": True,
-        "hsv_h": 0.015, "hsv_s": 0.4, "hsv_v": 0.3, "degrees": 5.0, "translate": 0.05,
-        "scale": 0.10, "shear": 0.0, "perspective": 0.0, "fliplr": 0.5, "flipud": 0.0,
-        "mosaic": 0.0, "mixup": 0.0, "cutmix": 0.0, "copy_paste": 0.0, "bgr": 0.0,
+        "hsv_h": 0.015, "hsv_s": 0.15, "hsv_v": 0.15, "degrees": 5.0, "translate": 0.05,
+        "scale": 0.30, "shear": 0.0, "perspective": 0.0, "fliplr": 0.5, "flipud": 0.0,
+        "mosaic": 0.5, "close_mosaic": 15, "mixup": 0.0, "cutmix": 0.0, "copy_paste": 0.0, "bgr": 0.0,
     }
     return {
         "schema_version": 1, "owner": OWNER, "seed": settings.seed,

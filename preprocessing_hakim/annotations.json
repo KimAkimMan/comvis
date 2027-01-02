@@ -127,10 +127,10 @@
       "source_sha256": "7fe805be9419789eb9c7bd32472bd6ee170787d86ef0a928110b96c8ec8b06a6",
       "decision": "keep",
       "source_class": "leopard",
-      "reason": "Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.",
+      "reason": "Dikoreksi menjadi jaguar pada audit train/val: pola roset besar bertitik tengah di punggung/panggul serta leher dan moncong kekar khas jaguar. Tetap memerlukan pemeriksaan ahli.",
       "objects": [
         {
-          "class_id": 0,
+          "class_id": 1,
           "xyxy": [
             0,
             5,
@@ -661,10 +661,10 @@
       "source_sha256": "32c37eba66989e250157df0cdda81c5cc4df0b9b417d56501a29720b3b29347a",
       "decision": "keep",
       "source_class": "leopard",
-      "reason": "Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.",
+      "reason": "Dikoreksi menjadi jaguar pada audit train/val: roset besar bertitik tengah di seluruh tubuh serta kepala lebar dan tungkai kekar khas jaguar. Tetap memerlukan pemeriksaan ahli.",
       "objects": [
         {
-          "class_id": 0,
+          "class_id": 1,
           "xyxy": [
             15,
             13,
@@ -1153,10 +1153,10 @@
       "source_sha256": "bc69fc8aa1be129062061ecb1a52eb708a78b172c5201c3f7a362a083b3f1105",
       "decision": "keep",
       "source_class": "leopard",
-      "reason": "Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.",
+      "reason": "Dikoreksi menjadi jaguar pada audit train/val: profil rahang/moncong lebar dengan roset tebal bertitik di pipi dan leher khas jaguar. Tetap memerlukan pemeriksaan ahli.",
       "objects": [
         {
-          "class_id": 0,
+          "class_id": 1,
           "xyxy": [
             0,
             0,
@@ -1762,10 +1762,10 @@
       "source_sha256": "a802552e7df65830c8aca47780aa7e02dccb129f24af39797aee982fe3522f6c",
       "decision": "keep",
       "source_class": "leopard",
-      "reason": "Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.",
+      "reason": "Dikoreksi menjadi jaguar pada audit train/val: roset besar bertitik tengah di panggul, tubuh kekar, dan kepala lebar khas jaguar. Tetap memerlukan pemeriksaan ahli.",
       "objects": [
         {
-          "class_id": 0,
+          "class_id": 1,
           "xyxy": [
             3,
             18,
@@ -1932,10 +1932,10 @@
       "source_sha256": "3279a6474da597e6c36fb7c8c3ac937e2df22d3aca0377dede80d5e35f652d2a",
       "decision": "keep",
       "source_class": "leopard",
-      "reason": "Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.",
+      "reason": "Dikoreksi menjadi jaguar pada audit train/val: profil rahang tebal dengan roset besar bertitik di leher khas jaguar. Tetap memerlukan pemeriksaan ahli.",
       "objects": [
         {
-          "class_id": 0,
+          "class_id": 1,
           "xyxy": [
             0,
             43,
@@ -8401,10 +8401,10 @@
       "source_sha256": "add418c35af512cd87a76581e8c9a67bec10f041d28b2201f5d268c6e9c40497",
       "decision": "keep",
       "source_class": "jaguar",
-      "reason": "Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.",
+      "reason": "Dikoreksi menjadi leopard pada audit train/val: moncong sempit memanjang dan roset kecil kosong tanpa titik tengah di bahu khas leopard. Tetap memerlukan pemeriksaan ahli.",
       "objects": [
         {
-          "class_id": 1,
+          "class_id": 0,
           "xyxy": [
             0,
             3,
@@ -9054,10 +9054,10 @@
       "source_sha256": "b38c29e588ac0a2ce7d86f42845df1b48095892c55b92c0c12b60cf3ab99a6f9",
       "decision": "keep",
       "source_class": "jaguar",
-      "reason": "Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.",
+      "reason": "Dikoreksi menjadi leopard pada audit train/val: tubuh ramping memanjang di dahan, ekor panjang, serta roset kecil kosong tanpa titik tengah khas leopard. Tetap memerlukan pemeriksaan ahli.",
       "objects": [
         {
-          "class_id": 1,
+          "class_id": 0,
           "xyxy": [
             0,
             5,
@@ -10030,10 +10030,10 @@
       "source_sha256": "d6a2fceb7baa41e55e0c5ff1a93a0ca8045199e154b5ebd89be0b21cd51fc842",
       "decision": "keep",
       "source_class": "jaguar",
-      "reason": "Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.",
+      "reason": "Dikoreksi menjadi leopard pada audit train/val: wajah/moncong sempit dengan bintik padat di pipi dan roset kosong tanpa titik di bahu khas leopard. Tetap memerlukan pemeriksaan ahli.",
       "objects": [
         {
-          "class_id": 1,
+          "class_id": 0,
           "xyxy": [
             0,
             0,
@@ -11877,10 +11877,10 @@
       "source_sha256": "0754f241251783f45774d4a7e8fe2f342aa9687b93314683d6f51d5c35e2b93e",
       "decision": "keep",
       "source_class": "jaguar",
-      "reason": "Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.",
+      "reason": "Dikoreksi menjadi leopard pada audit train/val: tubuh ramping menuruni dahan, ekor panjang, dan roset kosong tanpa titik tengah khas leopard. Tetap memerlukan pemeriksaan ahli.",
       "objects": [
         {
-          "class_id": 1,
+          "class_id": 0,
           "xyxy": [
             32,
             0,
@@ -11911,10 +11911,10 @@
       "source_sha256": "c080a84cd0b0dd65944878b02589e8703efdc79665ee118ea248d8efcb732150",
       "decision": "keep",
       "source_class": "jaguar",
-      "reason": "Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.",
+      "reason": "Dikoreksi menjadi leopard pada audit train/val: tubuh ramping berkaki panjang, ekor panjang melengkung, dan roset kosong tanpa titik tengah khas leopard. Tetap memerlukan pemeriksaan ahli.",
       "objects": [
         {
-          "class_id": 1,
+          "class_id": 0,
           "xyxy": [
             14,
             14,

@@ -6,7 +6,7 @@ dataset/AFRICAN LEOPARD/004.jpg,keep,leopard,leopard,Objek target terlihat; labe
 dataset/AFRICAN LEOPARD/005.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
 dataset/AFRICAN LEOPARD/006.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
 dataset/AFRICAN LEOPARD/007.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
-dataset/AFRICAN LEOPARD/008.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/008.jpg,relabel,leopard,jaguar,Dikoreksi menjadi jaguar pada audit train/val: pola roset besar bertitik tengah di punggung/panggul serta leher dan moncong kekar khas jaguar. Tetap memerlukan pemeriksaan ahli.,,,assistant_visual_review_of_source_images,False
 dataset/AFRICAN LEOPARD/009.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
 dataset/AFRICAN LEOPARD/010.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
 dataset/AFRICAN LEOPARD/011.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
@@ -38,7 +38,7 @@ dataset/AFRICAN LEOPARD/036.jpg,keep,leopard,leopard,Objek target terlihat; labe
 dataset/AFRICAN LEOPARD/037.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
 dataset/AFRICAN LEOPARD/038.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
 dataset/AFRICAN LEOPARD/039.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
-dataset/AFRICAN LEOPARD/040.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/040.jpg,relabel,leopard,jaguar,Dikoreksi menjadi jaguar pada audit train/val: roset besar bertitik tengah di seluruh tubuh serta kepala lebar dan tungkai kekar khas jaguar. Tetap memerlukan pemeriksaan ahli.,,,assistant_visual_review_of_source_images,False
 dataset/AFRICAN LEOPARD/041.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
 dataset/AFRICAN LEOPARD/042.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
 dataset/AFRICAN LEOPARD/043.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
@@ -67,7 +67,7 @@ dataset/AFRICAN LEOPARD/065.jpg,keep,leopard,leopard,Objek target terlihat; labe
 dataset/AFRICAN LEOPARD/066.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
 dataset/AFRICAN LEOPARD/067.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
 dataset/AFRICAN LEOPARD/068.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
-dataset/AFRICAN LEOPARD/069.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/069.jpg,relabel,leopard,jaguar,Dikoreksi menjadi jaguar pada audit train/val: profil rahang/moncong lebar dengan roset tebal bertitik di pipi dan leher khas jaguar. Tetap memerlukan pemeriksaan ahli.,,,assistant_visual_review_of_source_images,False
 dataset/AFRICAN LEOPARD/070.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
 dataset/AFRICAN LEOPARD/071.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
 dataset/AFRICAN LEOPARD/072.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
@@ -104,7 +104,7 @@ dataset/AFRICAN LEOPARD/102.jpg,keep,leopard,leopard,Objek target terlihat; labe
 dataset/AFRICAN LEOPARD/103.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
 dataset/AFRICAN LEOPARD/104.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
 dataset/AFRICAN LEOPARD/105.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
-dataset/AFRICAN LEOPARD/106.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/106.jpg,relabel,leopard,jaguar,"Dikoreksi menjadi jaguar pada audit train/val: roset besar bertitik tengah di panggul, tubuh kekar, dan kepala lebar khas jaguar. Tetap memerlukan pemeriksaan ahli.",,,assistant_visual_review_of_source_images,False
 dataset/AFRICAN LEOPARD/107.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
 dataset/AFRICAN LEOPARD/108.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
 dataset/AFRICAN LEOPARD/109.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
@@ -114,7 +114,7 @@ dataset/AFRICAN LEOPARD/112.jpg,keep,leopard,leopard,Objek target terlihat; labe
 dataset/AFRICAN LEOPARD/113.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
 dataset/AFRICAN LEOPARD/114.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
 dataset/AFRICAN LEOPARD/115.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
-dataset/AFRICAN LEOPARD/116.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/AFRICAN LEOPARD/116.jpg,relabel,leopard,jaguar,Dikoreksi menjadi jaguar pada audit train/val: profil rahang tebal dengan roset besar bertitik di leher khas jaguar. Tetap memerlukan pemeriksaan ahli.,,,assistant_visual_review_of_source_images,False
 dataset/AFRICAN LEOPARD/117.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
 dataset/AFRICAN LEOPARD/118.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
 dataset/AFRICAN LEOPARD/119.jpg,keep,leopard,leopard,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
@@ -497,7 +497,7 @@ dataset/JAGUAR/024.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder di
 dataset/JAGUAR/025.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
 dataset/JAGUAR/026.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
 dataset/JAGUAR/027.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
-dataset/JAGUAR/028.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/028.jpg,relabel,jaguar,leopard,Dikoreksi menjadi leopard pada audit train/val: moncong sempit memanjang dan roset kecil kosong tanpa titik tengah di bahu khas leopard. Tetap memerlukan pemeriksaan ahli.,,,assistant_visual_review_of_source_images,False
 dataset/JAGUAR/029.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
 dataset/JAGUAR/030.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
 dataset/JAGUAR/031.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
@@ -536,7 +536,7 @@ dataset/JAGUAR/063.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder di
 dataset/JAGUAR/064.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
 dataset/JAGUAR/065.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
 dataset/JAGUAR/066.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
-dataset/JAGUAR/067.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/067.jpg,relabel,jaguar,leopard,"Dikoreksi menjadi leopard pada audit train/val: tubuh ramping memanjang di dahan, ekor panjang, serta roset kecil kosong tanpa titik tengah khas leopard. Tetap memerlukan pemeriksaan ahli.",,,assistant_visual_review_of_source_images,False
 dataset/JAGUAR/068.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
 dataset/JAGUAR/069.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
 dataset/JAGUAR/070.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
@@ -594,7 +594,7 @@ dataset/JAGUAR/121.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder di
 dataset/JAGUAR/122.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
 dataset/JAGUAR/123.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
 dataset/JAGUAR/124.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
-dataset/JAGUAR/125.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/125.jpg,relabel,jaguar,leopard,Dikoreksi menjadi leopard pada audit train/val: wajah/moncong sempit dengan bintik padat di pipi dan roset kosong tanpa titik di bahu khas leopard. Tetap memerlukan pemeriksaan ahli.,,,assistant_visual_review_of_source_images,False
 dataset/JAGUAR/126.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
 dataset/JAGUAR/127.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
 dataset/JAGUAR/128.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
@@ -705,6 +705,6 @@ dataset/JAGUAR/232.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder di
 dataset/JAGUAR/233.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
 dataset/JAGUAR/234.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
 dataset/JAGUAR/235.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
-dataset/JAGUAR/236.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/236.jpg,relabel,jaguar,leopard,"Dikoreksi menjadi leopard pada audit train/val: tubuh ramping menuruni dahan, ekor panjang, dan roset kosong tanpa titik tengah khas leopard. Tetap memerlukan pemeriksaan ahli.",,,assistant_visual_review_of_source_images,False
 dataset/JAGUAR/237.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
-dataset/JAGUAR/238.jpg,keep,jaguar,jaguar,Objek target terlihat; label folder dipertahankan pada tinjauan visual awal.,,,assistant_visual_review_of_source_images,False
+dataset/JAGUAR/238.jpg,relabel,jaguar,leopard,"Dikoreksi menjadi leopard pada audit train/val: tubuh ramping berkaki panjang, ekor panjang melengkung, dan roset kosong tanpa titik tengah khas leopard. Tetap memerlukan pemeriksaan ahli.",,,assistant_visual_review_of_source_images,False

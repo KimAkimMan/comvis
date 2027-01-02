@@ -42,17 +42,17 @@
   "objects_per_class_per_split": {
     "train": {
       "leopard": 159,
-      "jaguar": 165,
+      "jaguar": 164,
       "cheetah": 162
     },
     "val": {
       "leopard": 34,
-      "cheetah": 36,
-      "jaguar": 35
+      "jaguar": 36,
+      "cheetah": 35
     },
     "test": {
       "leopard": 35,
-      "cheetah": 35,
+      "cheetah": 36,
       "jaguar": 35
     }
   },
@@ -64,7 +64,7 @@
     "inventory": "1077b07971339cc4d76460ca7265da3fa59cc6a254b8b53155a285a397e9c35b",
     "findings": "ea4fe16c3d289afc80d0c2e5ccb6534dd4184257eadaf0e6c0e2f762d0363174",
     "pairs": "827e3da975c35bf2af8c9422ba4d3f7426dfb3d87b984379e09892ec5e782d18",
-    "annotations": "400ab00f926a7a03ba85ca7476741a28a29b1a7b64c8bfbe4fea7203a4e31454",
+    "annotations": "2426e930b4f55d2402b43bf8084ab7479907eede8291145d7fbf05ec5dad4245",
     "groups": "62c654139d2818bcfc7155675900b6a123ea9f55e2b85b820e28ff6ef192b1a3"
   },
   "input_paths": {
@@ -86,16 +86,17 @@
     "seed": 42,
     "deterministic": true,
     "hsv_h": 0.015,
-    "hsv_s": 0.4,
-    "hsv_v": 0.3,
+    "hsv_s": 0.15,
+    "hsv_v": 0.15,
     "degrees": 5.0,
     "translate": 0.05,
-    "scale": 0.1,
+    "scale": 0.3,
     "shear": 0.0,
     "perspective": 0.0,
     "fliplr": 0.5,
     "flipud": 0.0,
-    "mosaic": 0.0,
+    "mosaic": 0.5,
+    "close_mosaic": 15,
     "mixup": 0.0,
     "cutmix": 0.0,
     "copy_paste": 0.0,
@@ -124,5 +125,5 @@
     "Pengelompokan foto terkait bersifat konservatif, tanpa metadata fotografer/sumber asli.",
     "Resolusi sumber 224 x 224 membatasi detail. Resize 640 tidak menambah informasi."
   ],
-  "dataset_fingerprint": "8bc8f1b3ae66fea6c90223b5a9ed95dccde74a9c8729b69df756fb4fbfbbfd10"
+  "dataset_fingerprint": "f6a73f9453b87c52ade825729d32fa9914b437e76f7ffb0a589b6b9b3cf9edae"
 }

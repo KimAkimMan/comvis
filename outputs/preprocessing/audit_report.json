@@ -13,17 +13,17 @@
   "objects_per_split": {
     "train": {
       "leopard": 159,
-      "jaguar": 165,
+      "jaguar": 164,
       "cheetah": 162
     },
     "val": {
       "leopard": 34,
-      "cheetah": 36,
-      "jaguar": 35
+      "jaguar": 36,
+      "cheetah": 35
     },
     "test": {
       "leopard": 35,
-      "cheetah": 35,
+      "cheetah": 36,
       "jaguar": 35
     }
   },
@@ -32,11 +32,11 @@
   "orphan_files": 0,
   "ready_for_loading": true,
   "status": "structural_audit_passed",
-  "dataset_fingerprint": "8bc8f1b3ae66fea6c90223b5a9ed95dccde74a9c8729b69df756fb4fbfbbfd10",
+  "dataset_fingerprint": "f6a73f9453b87c52ade825729d32fa9914b437e76f7ffb0a589b6b9b3cf9edae",
   "raw_images": 709,
   "selected_images": 693,
   "excluded_images": 16,
-  "relabelled_images": 3,
+  "relabelled_images": 13,
   "annotations_human_reviewed": false,
   "limitations": [
     "Anotasi visual awal oleh asisten, belum diperiksa manusia atau ahli taksonomi.",
