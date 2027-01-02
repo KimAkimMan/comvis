@@ -4,6 +4,8 @@ Fondasi Flutter untuk deteksi leopard, jaguar, dan cheetah dari foto. Tahap ini 
 
 Mulai dari [arsitektur](docs/architecture.md), [requirements](docs/requirements.md), dan [serah terima model](docs/model-handoff.md). Acuan visual ada di [rancangan aplikasi](../RANCANGAN_DESAIN_APLIKASI.md) dan [gambar desain](../desain-aplikasi/).
 
+Pembagian kerja aplikasi secara seimbang untuk Dika, Hakim, dan Deco, urutan implementasi sambil menunggu model, serta kriteria aplikasi selesai tersedia pada [arahan pengerjaan](docs/arahan-pengerjaan.md).
+
 ## Menjalankan fondasi
 
 Jalankan dari root repositori:
