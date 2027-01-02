@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "status": "awaiting_export",
+  "model_file": null,
+  "sha256": null,
+  "task": "object_detection",
+  "class_labels": [
+    "leopard",
+    "jaguar",
+    "cheetah"
+  ],
+  "input": {
+    "name": null,
+    "shape": null,
+    "dtype": null,
+    "layout": null,
+    "color_order": null,
+    "resize_mode": null,
+    "padding_value": null,
+    "normalization": null,
+    "quantization": null
+  },
+  "outputs": null,
+  "postprocessing": {
+    "box_format": null,
+    "coordinate_space": null,
+    "confidence_formula": null,
+    "nms_in_graph": null,
+    "nms_required_in_app": null
+  },
+  "export": {
+    "ultralytics_version": null,
+    "source_checkpoint": null,
+    "arguments": null,
+    "op_compatibility_checked": false
+  },
+  "validation": {
+    "reference_predictions": null,
+    "tolerance": null,
+    "tested_android_device": null,
+    "runtime": null
+  }
+}

@@ -443,17 +443,21 @@ Bagian ini hanya untuk handoff pengembang. Istilah implementasi tidak dimasukkan
 
 | Desain | Lokasi implementasi yang disarankan |
 | --- | --- |
-| Palet | `lib/theme/app_colors.dart` |
-| Tipografi | `lib/theme/app_typography.dart` |
-| Theme umum | `lib/theme/app_theme.dart` |
-| Layar | `lib/screens/` |
-| Komponen berulang | `lib/widgets/` |
-| Kotak dan pemetaan koordinat | `lib/widgets/detection_overlay.dart` |
-| Pemuatan model dan inferensi | `lib/services/detection_service.dart` |
-| Data hasil | `lib/models/detection_result.dart` |
-| Model Android | `assets/models/` |
-| Font lokal | `assets/fonts/` |
-| Foto contoh | `assets/images/` |
+| Palet | `mobile/lib/app/theme/app_colors.dart` |
+| Tipografi | `mobile/lib/app/theme/app_typography.dart` |
+| Theme umum | `mobile/lib/app/theme/app_theme.dart` |
+| Navigasi | `mobile/lib/app/router/app_router.dart` |
+| Layar dan controller | `mobile/lib/features/<fitur>/presentation/` |
+| Komponen berulang lintas fitur | `mobile/lib/shared/widgets/` |
+| Kotak dan pemetaan koordinat | `mobile/lib/features/detection/presentation/widgets/` |
+| Pemuatan model dan inferensi | `mobile/lib/features/detection/data/services/` |
+| Repository deteksi | `mobile/lib/features/detection/data/repositories/` |
+| Data hasil dan aturan kelas | `mobile/lib/features/detection/domain/` |
+| Model Android | `mobile/assets/models/` |
+| Font lokal | `mobile/assets/fonts/` |
+| Foto contoh | `mobile/assets/images/` |
+
+Fondasi awal telah disiapkan pada 2 Januari 2027: tema, shell navigasi, dependency, font, serta kontrak kelas/confidence. Tabel ini mencantumkan lokasi saat fitur diimplementasikan; kamera, inferensi, dan penyimpanan belum aktif. Struktur lengkap serta requirements berada di `mobile/docs/architecture.md` dan `mobile/docs/requirements.md`.
 
 Pisahkan status `loadingModel`, `ready`, `processing`, `updating`, `success`, `empty`, dan `error` agar sesuai dengan state Figma. Pemuatan model dan inferensi tidak dijalankan dalam build widget.
 
